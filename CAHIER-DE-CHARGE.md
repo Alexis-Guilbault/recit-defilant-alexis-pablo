@@ -22,12 +22,12 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | Qui est Batman ? | L'origine de Batman, qui est derrière le masque, ses autres noms | À droite, le texte reste fixe. À gauche, des images de différents pages couvertures de Batman défilent. | GSAP + ScrollTrigger |  |  |
-| 2 | Où réside-t-il ? | La ville de Gotham | Parrallax de Gotham, avec Arkham Asylum dans le fond | CSS au défilement |  |  |
-| 3 | Les alliés de Batman | Qui sont Robin, le commissaire Gordon, Batgirl, Alfred, etc. | Les personnages et leur description apparaissent au scroll | CSS au défilement |  |  |
-| 4 | Les ennemis de Batman | Qui sont les ennemis principaux de Batman | La page devient noir, des "Ha ha !" apparaissent et ensuite le Joker suivi d'autres méchants apparaissent à tour de rôle. | InteractionObserver |  |  |
-| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers, ils glitchent | CSS ay défilement + Spritesheet |  |  |
-| 6 | La transmédialité de Batman | L'adaptation en films, jeux, séries | scroll horizontal d'une ligne de temps | GSAP + ScrollTrigger |  |  |
+| 1 | Qui est Batman ? | L'origine de Batman, qui est derrière le masque, ses autres noms | À droite, le texte reste fixe. À gauche, des images de différents pages couvertures de Batman défilent. | GSAP + ScrollTrigger | Images régulières | Pablo |
+| 2 | Où réside-t-il ? | La ville de Gotham | Parrallax de Gotham, avec Arkham Asylum dans le fond | CSS au défilement | Parrallax (4 couches) | Alexis |
+| 3 | Les alliés de Batman | Qui sont Robin, le commissaire Gordon, Batgirl, Alfred, etc. | Les personnages et leur description apparaissent au scroll | CSS au défilement | Images régulières | Pablo |
+| 4 | Les ennemis de Batman | Qui sont les ennemis principaux de Batman | La page devient noir, des "Ha ha !" apparaissent et ensuite le Joker suivi d'autres méchants apparaissent à tour de rôle. | InteractionObserver | couches (5) | Alexis |
+| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS ay défilement | Parrallax (2 couches - 6 images) | Pablo |
+| 6 | La transmédialité de Batman | L'adaptation en films, jeux, séries | scroll horizontal d'une ligne de temps | GSAP + ScrollTrigger | Images régulières | Alexis |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -37,12 +37,12 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 |---|---|---|
 | Chapitres 1, 3, 5 | Pablo | Contenu, intégration, animations |
 | Chapitres 2, 4, 6 | Alexis | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
-| Média animable 2 : [format] | [Prénom] | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
-| *Fetch* externe et dataviz | [Prénom] | |
-| Chargement des chapitres (JSON) | [Prénom] | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
+| Média animable 1 : Parrallax (Chapitre 2) | Alexis | Préparation et intégration |
+| Média animable 2 : Parrallax | Pablo (Chapitre 5) | Préparation et intégration |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | Pablo | Programmation |
+| *Fetch* externe et dataviz | Alexis | Programmation |
+| Chargement des chapitres (JSON) | Pablo | Programmation |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | Programmation |
 
 ## 5. Le modèle de données
 
