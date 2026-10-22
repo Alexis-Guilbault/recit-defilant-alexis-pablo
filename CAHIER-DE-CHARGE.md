@@ -1,9 +1,9 @@
-# Cahier de charges : [Titre du récit]
+# Cahier de charges : L’Héritage du Chevalier Noir
 
 **Équipe** : Alexis Guilbault, Pablo Pereira Calderon
 **Thème** : Vitrine
 **Brainstorm** : https://www.figma.com/board/RfP2XjwQjj9ft4zaItZGAn/Sans-titre?node-id=0-1&t=k0OFb5um0OSZR6re-1
-**Storyboard Figma** : [lien]
+**Storyboard Figma** : [lien](https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_pereira_pablo_web_05?node-id=0-1&t=8CeYh0fSN7QPqKj0-1)
 **Storyboard PDF** : [documentation/storyboard.pdf](storyboard.pdf)
 
 ## 1. Le concept
@@ -14,8 +14,9 @@ Le récit agit d'introduction à l'univers de Batman. Il parle de l'homme derri�
 **En une phrase** : Présentation de l'univers Batman à l'audience général.
 
 ## 2. Le storyboard
+Le projet commence avec une présentation de Batman, puis le défilement de la page permet de découvrir Gotham City ses alliés et ses ennemis à travers différentes animations. On découvre ensuite son rôle et son importance dans l'univers de DC, notamment avec la Justice League. Pour terminer, une ligne du temps présente l'évolution de Batman et sa présence dans différents médias.
 
-[Le lien Figma, et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.]
+[Storyboard](https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_pereira_pablo_web_05?node-id=0-1&t=8CeYh0fSN7QPqKj0-1)
 
 ## 3. Les chapitres
 
@@ -75,7 +76,7 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| | | | | |
+| img |  | | | |
 
 Médias animables choisis :
 
