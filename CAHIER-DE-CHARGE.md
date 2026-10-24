@@ -28,8 +28,6 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 | 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS ay défilement | Parrallax (2 couches - 7 images) | Pablo |
 | 6 | La transmédialité de Batman | L'adaptation en films, jeux, séries | scroll horizontal d'une ligne de temps | GSAP + ScrollTrigger | Images régulières | Alexis |
 
-Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
-
 ## 4. La matrice de responsabilités
 
 | Élément | Responsable | Ce que ça comprend |
@@ -37,7 +35,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 1, 3, 5 | Pablo | Contenu, intégration, animations |
 | Chapitres 2, 4, 6 | Alexis | Contenu, intégration, animations |
 | Média animable 1 : Parrallax (Chapitre 2) | Alexis | Préparation et intégration |
-| Média animable 2 : Parrallax | Pablo (Chapitre 5) | Préparation et intégration |
+| Média animable 2 : Parrallax (Chapitre 5) | Pablo | Préparation et intégration |
 | Composant Vue : [navigateur de chapitres ou barre de progression] | Pablo | Programmation |
 | *Fetch* externe et dataviz | Alexis | Programmation |
 | Chargement des chapitres (JSON) | Pablo | Programmation |
@@ -49,38 +47,45 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON (inspirez-vo
 
 ```json
 {
-  "id": 1,
-  "titre": "La forêt s'éveille",
+  "id": 4,
+  "titre": "Les ennemis de Batman",
   "texte": "...",
+  "type":"fade-in",
   "medias": [
-    { "type": "image", "src": "assets/images/foret-fond.webp", "alt": "..." }
+    { "type": "image", "src": "assets/images/joker.webp", "alt": "...", "titre":"Le Joker", "position_fadein":"[nombre]" }
+    { "type": "image", "src": "assets/images/riddler.webp", "alt": "...", "titre":"Le Sphinx", "position_fadein":"[nombre]" }
+    { "type": "image", "src": "assets/images/catwoman.webp", "alt": "...", "titre":"Catwoman", "position_fadein":"[nombre]" }
+    { "type": "image", "src": "assets/images/twoface.webp", "alt": "...", "titre":"Pile ou face", "position_fadein":"[nombre]" }
+    { "type": "image", "src": "assets/images/penguin.webp", "alt": "...", "titre":"Le Pingouin", "position_fadein":"[nombre]" }
   ]
 }
 ```
 
-[Ajoutez ou retirez des propriétés selon vos besoins, et expliquez en 1 ou 2 phrases vos choix.]
+Avec ce modèle, on peut spécifier le type d'animation et adapter le JSON en conséquence via un switch et beaucoup de if. De plus, on vise la simplicité avec ce format.
 
 ## 6. La dataviz
 
-L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
-
-- **Chapitre** : [numéro]
-- **La question** à laquelle le moment répond : [ex. combien de fois la Terre a-t-elle tremblé cette semaine?]
-- **Genre de données souhaitées** : [ex. la température heure par heure dans une ville]
-- **La forme imaginée** : [chiffre géant / une unité par donnée / barres / échelle / ligne du temps / autre]
-- **Ce qu'elles racontent dans le récit** : [1 ou 2 phrases : la chute]
-- **Pistes d'API, si vous en avez trouvé** : [facultatif]
+- **Chapitre** : 1
+- **La question** à laquelle le moment répond : Combien de bandes-dessinnées contiennent Batman ?
+- **Genre de données souhaitées** : Nombre de numéros de BD contenant Batman
+- **La forme imaginée** : Chiffre géant
+- **Ce qu'elles racontent dans le récit** : L'importance de Batman dans l'univers des bandes-dessinées.
 
 ## 7. L'inventaire des médias
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| img |  | | | |
+| 5 Pages couverture de Batman | 1 | Trouvés dans des banques de BDs | Images matricielles | Pablo |
+| 4 couches pour un parrallax (lune ou bat-signal, montagnes, asile d'Arkham, île d'Arkham) | 2 | Produites | Images vectorielles | Alexis |
+| Images des personnages suivant : Robin (Dick Grayson), Batgirl (Barbara Gordon), Commisionnaire Gordon et Alfred | 3 | Trouvés dans des banques de BDs et isolés de leur fond | Images matricielles | Pablo |
+| Images des personnages suivant : Joker, Sphinx, Pingouin, Pile ou Face et Catwoman | 4 | Trouvés dans des banques de BDs et isolés de leur fond | Images matricielles | Alexis |
+| 2 calques (Bat-cave et Ligue des justiciers (donc Wonder Woman, Superman, Martian Manhunter, Aquaman, Flash et Green Lantern)) | 5 | Trouvés dans des banques de BDs et isolés ou produites | Images matricielles ou vectorielles | Pablo |
+| 5-6 posters de films, jeux ou séries Batman | 6 | Banque d'images | Images matricielles | Alexis |
 
 Médias animables choisis :
 
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+- Alexis : image en calques, pour le chapitre 2
+- Pablo : image en calques, pour le chapitre 5
 
 ## 8. Les choix technologiques (NE PAS REMPLIR TOUT DE SUITE)
 
@@ -102,4 +107,5 @@ Médias animables choisis :
 
 ## 10. Les risques et le plan B
 
-[2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
+1. Si le moment Dataviz est infaisable (Manque d'APi pour la donnée voulue ou donnée inexacte), on pourrait le changer pour, par exemple, des données sur des films Batman
+2. Si le modèle JSON devient trop limité pour ce qui est voulu, il pourrait être changer en s'inspirant, par exemple, du deuxième exemple dans le wiki.
