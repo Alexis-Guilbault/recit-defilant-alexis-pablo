@@ -16,3 +16,34 @@ https://isladjan.com/blog/web-design/
 J'aime beaucoup le concept de parallax et le site ici le montre très bien et j'aimerais essayer d'en intégrer.
 
 https://codepen.io/isladjan/pen/abdyPBw
+
+## 5 questions à chaque bloc de cours
+
+<br>
+
+-  Qu'est-ce que j'ai accompli depuis le dernier bloc?
+
+- Quelle a été ma principale difficulté et comment je l'ai surmontée?
+
+- Qu'est-ce que j'ai appris que je ne savais pas avant?
+
+- Quelle est ma prochaine étape concrète?
+
+- Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+
+<br>
+
+---
+
+## Bloc 1 (Design)
+
+
+- J'ai contribué à la conception du storyboard et au développement de l'idée du projet. 
+- De visualisé les animations au travers du storyboard.J'ai juste conssumé beaucoup de médias pour me donner une idée de ce que je voulais faire dans la page.
+- J'ai appris plusieurs type d'animation différente à incorporer dans se projet.
+- Trouver les médias, commencer à faire un prototype de se que va être la page.
+- Je n'ai pas encore utilisé d'IA pour la conception des médias. 
+
+
+
+---
