@@ -1,5 +1,27 @@
+# Bloc 1 : Concept
+
 https://www.sbs.com.au/theboat/ : Effets parallax (ex. images défilent plus lentement derrière le texte, effets de tweening avec parallax sur certaines animations d'images) Je garderais l'effet parallax du texte vs. les images.
 
 https://pudding.cool/2026/06/mow/ : Une section reste figée pendant que l'autre scroll. La section figée aide à visuellement démontrer ce qui est lu par le texte. Je garderais les éléments qui se modifient au scroll selon le défilement du texte.
 
 https://symboolic.com/en : À un moment, il y a une section qui scroll et une figée, le scroll fait augmenter l'opacité de certaines parties de l'image à gauche, en même temps de faire défiler les cartes à droite.
+
+**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+
+J'ai rempli la plupart du cahier de charge et fait une grosse partie du scénarimage desktop et mobile.
+
+**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+
+La maquette du scénarimage sur Figma a été très difficile à utiliser (particulièrement puisqu'il a été importé comme composante Figma, donc non ou peu modifiable, ce qui a causé du trouble lors de l'assemblage des panneaux.)
+
+**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+
+À quel point les APIs sont accessibles. C'est un concept qui a toujours été superflu pour moi avant ce projet.
+
+**Quelle est ma prochaine étape concrète?**
+
+Trouver et créer les médias nécessaires pour la réalisation du projet.
+
+**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
+
+Pas d'IA utilisé.

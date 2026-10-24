@@ -8,7 +8,6 @@
 
 ## 1. Le concept
 
-[En 3 à 5 phrases : de quoi parle votre récit, quelle émotion ou quelle idée le visiteur doit retenir, et à qui il s'adresse.]
 Le récit agit d'introduction à l'univers de Batman. Il parle de l'homme derrière le masque, la ville où il réside, ses rivaux et alliés, et son impact sur les bandes-dessinés DC et ses adaptations en dehors de la page. L'esthétique relète celle des bandes-dessinées Batman (esthétique moderne) pour introduire l'univers visuel de Batman au lecteur.
 
 **En une phrase** : Présentation de l'univers Batman à l'audience général.
@@ -26,7 +25,7 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 | 2 | Où réside-t-il ? | La ville de Gotham | Parrallax de Gotham, avec Arkham Asylum dans le fond | CSS au défilement | Parrallax (4 couches) | Alexis |
 | 3 | Les alliés de Batman | Qui sont Robin, le commissaire Gordon, Batgirl, Alfred, etc. | Les personnages et leur description apparaissent au scroll | CSS au défilement | Images régulières | Pablo |
 | 4 | Les ennemis de Batman | Qui sont les ennemis principaux de Batman | La page devient noir, des "Ha ha !" apparaissent et ensuite le Joker suivi d'autres méchants apparaissent à tour de rôle. | InteractionObserver | couches (5) | Alexis |
-| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS ay défilement | Parrallax (2 couches - 6 images) | Pablo |
+| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS ay défilement | Parrallax (2 couches - 7 images) | Pablo |
 | 6 | La transmédialité de Batman | L'adaptation en films, jeux, séries | scroll horizontal d'une ligne de temps | GSAP + ScrollTrigger | Images régulières | Alexis |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
