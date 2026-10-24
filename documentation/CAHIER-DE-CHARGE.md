@@ -96,16 +96,17 @@ Médias animables choisis :
 - **Hébergement** : [...]
 - **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : [...]
 
-## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
+## 9. Le calendrier de l'équipe (jusqu'au cours du 28 octobre)
 
-| Semaine | [Prénom] | [Prénom] |
-|---|---|---|
-| 23 oct. | | |
-| 28 oct. | | |
-| 4 nov. | | |
-| 11 nov. | | |
+**Alexis:**
+- Créer les médias des chapitres 2 et 4
+- Rédiger le texte du chapitre 2
+
+**Pablo:**
+- Créer les médias des chapitres 1 et 3
+- Rédiger le texte du chapitre 1
 
 ## 10. Les risques et le plan B
 
-1. Si le moment Dataviz est infaisable (Manque d'APi pour la donnée voulue ou donnée inexacte), on pourrait le changer pour, par exemple, des données sur des films Batman
+1. Si le moment Dataviz est infaisable (Manque d'API pour la donnée voulue ou donnée inexacte), on pourrait le changer pour, par exemple, des données sur des films Batman
 2. Si le modèle JSON devient trop limité pour ce qui est voulu, il pourrait être changer en s'inspirant, par exemple, du deuxième exemple dans le wiki.
