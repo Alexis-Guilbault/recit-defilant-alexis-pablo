@@ -1,0 +1,74 @@
+[
+{
+  "id": "la-foret",
+  "numero": 1,
+  "titre": "Dans la forêt",
+  "responsable": "Pablo",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+},
+{
+  "id": "la-foret",
+  "numero": 2,
+  "titre": "Dans la forêt",
+  "responsable": "Zoé",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+},
+{
+  "id": "la-foret",
+  "numero": 3,
+  "titre": "Dans la forêt",
+  "responsable": "Pablo",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+},
+{
+  "id": "la-foret",
+  "numero": 4,
+  "titre": "Dans la forêt",
+  "responsable": "Zoé",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+},
+{
+  "id": "la-foret",
+  "numero": 5,
+  "titre": "Dans la forêt",
+  "responsable": "Pablo",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+},
+{
+  "id": "la-foret",
+  "numero": 6,
+  "titre": "Dans la forêt",
+  "responsable": "Zoé",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "sprite": "assets/images/chaperon-marche.webp",
+    "images": 8,
+    "alt": "Le Petit Chaperon rouge marche dans la forêt"
+  }
+}
+]
