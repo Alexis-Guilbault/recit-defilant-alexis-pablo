@@ -1,0 +1,67 @@
+# Chapitre 1
+
+
+# Chapitre 2
+## Où reside-t-il ?
+Bruce Wayne vit dans Gotham City, où la série se passe principalement. Il s’agit d’une ville fictive basée aux États-Unis. (Plus spécifiquement, New Jersey) Le thème centrale qu’expose cette ville est la corruption, plus particulièrement dans la police. Il y a plusieurs familles de crimes (ex. Mafias) dans la ville, tel que la famille Falcone. Certains lieux majeurs de cette ville sont : Le manoir Wayne où réside Bruce Wayne ; Ace Chemicals, entreprise chimique qui fut le lieu où le premier combat entre Batman et Joker (Red Hood dans ce temps) ; Crime Alley, la rue où les parents de Bruce Wayne ont été assassinés et, finalement, l’Asile d’Arkham. Il s’agit d’un asile où les ennemis principaux de Batman se font incarcérés. En tandem avec le thème de corruption, l’asile est extrêmement corrompu et les évasions sont extrêmement fréquentes.
+
+# Chapitre 3
+
+
+# Chapitre 4
+## Joker
+Un criminel fou qui utilise ses connaissances en chimie pour développer des poisons et gadgets spéciaux liés au cirque ou à des accessoires de clowns.
+
+## Double-Face
+Un ancien procureur qui a tombé dans la folie après avoir été défiguré par un criminel. Il utilise une pièce pour déterminer s'il fait le bien (côté propre) ou le mal (côté défiguré).
+
+## Pingouin
+Chef criminel ayant été élevé par des manchots. Il les utilise dans ses crimes, entre autre pour y attacher des bombes.
+
+## Catwoman
+Bandit neutre agissant comme intérêt romantique pour Bruce Wayne dans plusieurs histoires. Elle fait des crimes autour des chats, et vole souvent des objets tels que des bijoux.
+
+## Sphinx
+Génie criminel qui défie Batman en donnant des indices vagues de ses crimes et force le justicier à résoudre des énigmes pour résoudre ses crimes.
+
+# Chapitre 5
+
+
+# Chapitre 6
+## Les adaptations de Batman
+
+### Batman (1966)
+Forme : Série télévisée
+Nombre d'épisodes : 120
+Réalisateur : William Dozier
+Acteur de Batman : Adam West
+
+### Batman (1989)
+Forme : Film
+Réalisateur : Tim Burton
+Acteur de Batman : Michael Keaton
+Box Office : 411.6 millions
+
+### Batman : The Animated Series (1992 - 1995)
+Forme : Série d'animation
+Nombre d'épisodes : 85
+Réalisateur : Andrea Romano
+Doubleur de Batman : Kevin Conroy
+
+### Dark Knight (2008)
+Forme : Film
+Réalisateur : Christopher Nolan
+Acteur de Batman : Christian Bale
+Box Office : 1.009 milliard
+
+### Batman : Arkham Asylum (2009)
+Forme : Jeu Vidéo
+Réalisateur : Sefton Hill
+Console : PS3, Xbox 360, Windows, MacOS, PS4, Xbox One, Nintendo Switch
+Genre : Action-aventure
+
+### The Batman (2022)
+Forme : Film
+Réalisateur : Matt Reeves
+Acteur de Batman : Robert Pattinson
+Box Office : 772.3 million
