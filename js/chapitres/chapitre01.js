@@ -16,7 +16,7 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
 }
 
-gsap.fromto(".container",{
+gsap.fromTo(".container",{
   backgroundColor :"#838B2F",
   duration: 2.5,
 
