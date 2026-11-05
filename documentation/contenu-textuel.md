@@ -6,7 +6,14 @@
 Bruce Wayne vit dans Gotham City, où la série se passe principalement. Il s’agit d’une ville fictive basée aux États-Unis. (Plus spécifiquement, New Jersey) Le thème centrale qu’expose cette ville est la corruption, plus particulièrement dans la police. Il y a plusieurs familles de crimes (ex. Mafias) dans la ville, tel que la famille Falcone. Certains lieux majeurs de cette ville sont : Le manoir Wayne où réside Bruce Wayne ; Ace Chemicals, entreprise chimique qui fut le lieu où le premier combat entre Batman et Joker (Red Hood dans ce temps) ; Crime Alley, la rue où les parents de Bruce Wayne ont été assassinés et, finalement, l’Asile d’Arkham. Il s’agit d’un asile où les ennemis principaux de Batman se font incarcérés. En tandem avec le thème de corruption, l’asile est extrêmement corrompu et les évasions sont extrêmement fréquentes.
 
 # Chapitre 3
-
+## Alfred Pennyworth
+Alfred est le majordome de la famille Wayne, mais il est bien plus qu'un simple employé pour Bruce. Il agit comme une figure paternelle, un confident et un soutien indispensable dans sa mission de protéger Gotham.
+## Dick Grayson (Robin)
+Dick Grayson est le premier Robin et le partenaire de Batman dans sa lutte contre le crime. Ancien acrobate de cirque, il a été recueilli par Bruce Wayne après le meurtre de ses parents et est devenu par la suite le héros connu sous le nom de Nightwing.
+## Jim Gordon 
+Jim Gordon est le commissaire de police de Gotham et l'un des rares policiers en qui Batman a entièrement confiance. Il collabore régulièrement avec lui pour combattre la criminalité et faire régner la justice dans la ville.
+## Barbara Gordon (Batgirl)
+Barbara Gordon est la fille du commissaire Jim Gordon et une alliée importante de Batman. Sous l'identité de Batgirl, elle combat le crime à Gotham grâce à ses talents de combattante et à son intelligence, avant de devenir également connue sous le nom d'Oracle.
 
 # Chapitre 4
 ## Joker
