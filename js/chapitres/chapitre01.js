@@ -15,3 +15,12 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 }
+
+gsap.fromto(".container",{
+  backgroundColor :"#838B2F",
+  duration: 2.5,
+
+},{
+  backgroundColor:"#ff0000",
+  yoyo: true
+})
