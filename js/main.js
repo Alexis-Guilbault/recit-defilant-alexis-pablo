@@ -7,6 +7,8 @@ import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
 
+gsap.registerPlugin(ScrollTrigger);
+
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
 // Une section par chapitre : le texte (commun à tous),
