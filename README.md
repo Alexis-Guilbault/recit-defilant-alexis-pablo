@@ -11,5 +11,5 @@ https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
-| `foret-fond.webp` | 1 | [Unsplash](lien) | Nom auteur | Licence Unsplash | Découpé 3 calques |
-| `renard.svg` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `alfred_pennyworth_02` | 3 | [Bande dessinée](https://all-worlds-alliance.fandom.com/wiki/Alfred_Pennyworth) | Nom auteur | Licence Unsplash | Découpé 3 calques |
+| `batgirl_01` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
