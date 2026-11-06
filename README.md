@@ -11,5 +11,9 @@ https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
-| `foret-fond.webp` | 1 | [Unsplash](lien) | Nom auteur | Licence Unsplash | Découpé 3 calques |
-| `renard.svg` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| Calques de Gotham | 2 | Créée sur Figma | Alexis Guilbault | Propriétaire | Créée |
+| `01joker.webp` | 4 | ![Batman : the Animated Series](https://www.hatcherscollectibles.com/products/batman-the-animated-series-figpin-the-joker)  | Alexis Guilbault | Pas trouvée | Non |
+| `02two-face.webp` | 4 | ![Batman : the Animated Series](https://poohsadventures.miraheze.org/wiki/Two-Face_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
+| `03penguin.webp` | 4 | ![Batman : the Animated Series](https://villains.fandom.com/wiki/Penguin_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
+| `04catwoman.webp` | 4 | ![Batman : the Animated Series](https://poohsadventures.miraheze.org/wiki/Two-Face_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
+| `05riddler.webp` | 4 | ![Batman : the Animated Series](https://poohsadventures.miraheze.org/wiki/Two-Face_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
