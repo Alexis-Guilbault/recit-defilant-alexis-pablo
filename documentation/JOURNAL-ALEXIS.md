@@ -25,3 +25,24 @@ Trouver et créer les médias nécessaires pour la réalisation du projet.
 **Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
 
 Pas d'IA utilisé.
+
+# Bloc 2 : Point de contrôle
+**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+
+Test d'animation, structure de base du projet, trouver et créer les médias.
+
+**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+
+Créer les calques du parallax (chapitre 2) pour lequel je n'avais pas de motivation à créer et j'ai eu plusieurs problèmes de couleur et perspective. Je l'ai surmonté via de la détermination et via des gradients (pour donner une impression d'ombres).
+
+**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+
+Comment marche GSAP.
+
+**Quelle est ma prochaine étape concrète?**
+
+Faire le HTML (directement dans le document HTML ou dans le JSON selon les consignes) du projet.
+
+**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
+
+Pas d'IA utilisé.
