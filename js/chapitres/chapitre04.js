@@ -15,3 +15,13 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 }
+
+gsap.fromTo(".circle", {
+    x:"20vw"
+  }, {
+    x:"80vw",
+    duration:3,
+    ease:"fadein",
+    yoyo:true,
+    repeat:-1,
+  });

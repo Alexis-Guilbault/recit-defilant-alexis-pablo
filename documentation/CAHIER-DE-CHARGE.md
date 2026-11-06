@@ -40,6 +40,7 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 | *Fetch* externe et dataviz | Alexis | Programmation |
 | Chargement des chapitres (JSON) | Pablo | Programmation |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | Programmation |
+| Extension GSAP : ScrambleText, chapitre 5 | Pablo | Le texte de ce chapitre se décode au scroll (totalement décodé une fois le texte au centre) |
 
 ## 5. Le modèle de données
 

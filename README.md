@@ -1,7 +1,7 @@
 # recit-defilant-alexis-pablo
 Alexis Guilbault, Pablo Pereira Calderon
 
-L'univers de chevalier noir
+L'univers du chevalier noir
 
 Présentation de l'univers Batman à l'audience générale.
 
