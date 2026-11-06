@@ -47,3 +47,11 @@ https://codepen.io/isladjan/pen/abdyPBw
 
 
 ---
+
+## Bloc 2 (Point de contrôle)
+
+- J'ai fais un test d'animation avec gsap et avancer mes chapitres (text et assets) 
+- De comprendre les pull request et gsap
+- J'ai appris que gsap c'est vraiment une bonne ressource
+- Commencer à faire du HTML et suivre les prochaines étapes (Json)
+- Je n'ai pas encore utilisé d'IA pour la conception des médias. 
