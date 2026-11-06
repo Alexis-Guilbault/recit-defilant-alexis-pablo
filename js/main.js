@@ -6,9 +6,8 @@ import * as ch03 from "./chapitres/chapitre03.js";
 import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
-// ... un import par chapitre
 
-const chapterModules = [ch01, ch02, ch03];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
 // Une section par chapitre : le texte (commun à tous),
 // puis le média, créé par le module du chapitre
@@ -39,5 +38,3 @@ async function init() {
     chapterModules[index].animate(section, chapter);
   });
 }
-
-init();
