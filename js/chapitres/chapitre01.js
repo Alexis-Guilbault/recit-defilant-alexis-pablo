@@ -18,9 +18,9 @@ export function animate(section, chapter) {
 
 gsap.fromTo(".container",{
   backgroundColor :"#838B2F",
-  duration: 2.5,
-
 },{
   backgroundColor:"#ff0000",
+  duration: 2.5,
+  repeat: -1,
   yoyo: true
-})
+});
