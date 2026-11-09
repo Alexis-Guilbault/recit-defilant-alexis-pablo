@@ -1,5 +1,25 @@
-.container {
+#intro-batman {
+    min-height: 100vh;
     background-color: black;
-    width: 50px;
-    height: 75px;
+}
+.container-ch1 {
+    display: flex;
+    min-height: 100vh;
+}
+
+.comic-cover,
+.text-ch1 {
+    width: 50%;
+    color: white;
+    font-size: 25px;
+}
+
+.comic-cover {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.comic-mouvement {
+    display: flex;
+    flex-direction: column;
 }
