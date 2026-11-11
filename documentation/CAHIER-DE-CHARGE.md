@@ -25,7 +25,7 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 | 2 | Où réside-t-il ? | La ville de Gotham | Parrallax de Gotham, avec Arkham Asylum dans le fond | CSS au défilement | Parrallax (4 couches) | Alexis |
 | 3 | Les alliés de Batman | Qui sont Robin, le commissaire Gordon, Batgirl, Alfred, etc. | Les personnages et leur description apparaissent au scroll | CSS au défilement | Images régulières | Pablo |
 | 4 | Les ennemis de Batman | Qui sont les ennemis principaux de Batman | La page devient noir, des "Ha ha !" apparaissent et ensuite le Joker suivi d'autres méchants apparaissent à tour de rôle. | InteractionObserver | couches (5) | Alexis |
-| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS ay défilement | Parrallax (2 couches - 7 images) | Pablo |
+| 5 | L'impact de Batman dans l'univers DC | La ligue des justiciers | On voit des hologrammes des membres de la ligue des justiciers | CSS au défilement | Parrallax (2 couches - 7 images) | Pablo |
 | 6 | La transmédialité de Batman | L'adaptation en films, jeux, séries | scroll horizontal d'une ligne de temps | GSAP + ScrollTrigger | Images régulières | Alexis |
 
 ## 4. La matrice de responsabilités
