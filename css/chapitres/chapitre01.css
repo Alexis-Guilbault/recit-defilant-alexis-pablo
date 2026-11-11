@@ -1,25 +1,19 @@
 #intro-batman {
-    min-height: 100vh;
-    background-color: black;
-}
-.container-ch1 {
+  min-height: 100vh;
+  background-color: black;
+  & > .container-ch1 {
     display: flex;
     min-height: 100vh;
-}
-
-.comic-cover,
-.text-ch1 {
-    width: 50%;
-    color: white;
-    font-size: 25px;
-}
-
-.comic-cover {
-    height: 100vh;
-    overflow: hidden;
-}
-
-.comic-mouvement {
-    display: flex;
-    flex-direction: column;
+    padding: 5% 3%;
+    gap: 5%;
+    & > .comic-cover,
+    .text-ch1 {
+      width: 50%;
+      color: white;
+      & > .comic-mouvement {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  }
 }
