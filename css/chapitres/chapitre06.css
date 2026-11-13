@@ -1,0 +1,17 @@
+#adaptations {
+    padding: 50vh 0 10vh 0;
+    &>div {
+        padding: 10vh 0 10vh 150vw;
+        display: flex;
+        gap: 150vw;
+        width: 1500vw;
+        &>div {
+            display: flex;
+            width: 70vw;
+            gap: 5vw;
+            &>img {
+                max-width: 50%;
+            }
+        }
+    }
+}

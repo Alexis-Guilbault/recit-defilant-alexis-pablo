@@ -7,4 +7,5 @@
 body {
   font-family: "Jolly Lodger";
   font-size: 3vw;
+  overflow-x: clip;
 }
