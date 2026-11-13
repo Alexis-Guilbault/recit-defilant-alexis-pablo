@@ -2,16 +2,55 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    &> div {
+
+    &>div {
         display: flex;
         flex-direction: column;
         align-items: center;
         width: 35vw;
+
         &>img {
             max-width: 100%;
         }
+
         &:nth-child(even) {
             align-self: flex-end;
         }
     }
+}
+
+.slide_left {
+    animation-name: slide-left;
+}
+
+.slide_right {
+    animation-name: slide-right;
+}
+
+@keyframes slide-left {
+    from {
+        opacity: 0;
+        transform: translateX(-150%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-right {
+    from {
+        opacity: 0;
+        transform: translateX(150%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.card {
+  animation: reveal 1s ease-out;
 }
