@@ -32,6 +32,8 @@ Bandit neutre agissant comme intérêt romantique pour Bruce Wayne dans plusieur
 Génie criminel qui défie Batman en donnant des indices vagues de ses crimes et force le justicier à résoudre des énigmes pour résoudre ses crimes.
 
 # Chapitre 5
+## La ligue des Justiciers
+L'influence de Batman dans l'univers DC dépasse largement les frontières de Gotham City. Son rôle au sein de la Ligue des justiciers est particulièrement important, puisqu'il collabore avec des héros possédant des pouvoirs extraordinaires, comme Superman, Wonder Woman et Flash. Même sans superpouvoirs, il arrive à se démarquer grâce à son intelligence, ses stratégies et sa capacité à anticiper les actions de ses adversaires. Il agit souvent comme le stratège de l'équipe et joue un rôle essentiel dans la préparation des missions et des combats contre des menaces majeures. Sa méfiance et sa prudence peuvent parfois créer des tensions avec les autres membres, mais elles permettent aussi à la Ligue de mieux se préparer aux dangers qu'elle doit affronter. Batman apporte une perspective différente au groupe et démontre que la force ne repose pas uniquement sur les pouvoirs physiques. Son influence fait de lui un membre important de la Ligue des justiciers et prouve qu'un héros sans superpouvoir peut contribuer à protéger l'ensemble de l'univers DC.
 
 
 # Chapitre 6
