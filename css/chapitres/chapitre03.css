@@ -21,25 +21,15 @@
 
 .slide_left {
     animation-name: slide-left;
+    animation-duration: 2500ms;
 }
 
 .slide_right {
     animation-name: slide-right;
+    animation-duration: 2500ms;
 }
 
 @keyframes slide-left {
-    from {
-        opacity: 0;
-        transform: translateX(-150%);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-@keyframes slide-right {
     from {
         opacity: 0;
         transform: translateX(150%);
@@ -51,6 +41,14 @@
     }
 }
 
-.card {
-  animation: reveal 1s ease-out;
+@keyframes slide-right {
+    from {
+        opacity: 0;
+        transform: translateX(-150%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
