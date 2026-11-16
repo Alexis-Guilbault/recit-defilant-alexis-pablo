@@ -1,18 +1,19 @@
 #intro-ennemis {
-    background-color: #000;
     color: #fff;
-    padding: 100vh 0;
+    padding: 100vh 0 200vh 0;
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 50vh;
     &>.hahas {
         height: 150vh;
         width: 100vw;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        padding: 5vh 0;
+        padding: 100vh 0;
         &>.haha {
+            opacity: 0;
             height: 5vh;
             display: flex;
             gap: 2vw;
@@ -35,20 +36,60 @@
     &>.villain {
         width: 40%;
         text-align: center;
+        &>div {
+            z-index: 7;
+        }
         &>img {
             max-width: 50%;
+            max-height: 50%;
+        }
+        &:nth-child(2)>img {
+            z-index: 6;
         }
         &:nth-child(3)>img {
             transform: translate(-15vw);
+            z-index: 5;
         }
         &:nth-child(4)>img {
             transform: translate(15vw);
+            z-index: 4;
         }
         &:nth-child(5)>img {
             transform: translate(-30vw);
+            z-index: 3;
         }
         &:nth-child(6)>img {
             transform: translate(30vw);
+            z-index: 2;
         }
     }
+}
+
+@keyframes changement-couleur {
+    0% { background-color: #fff; }
+    10% { background-color: #000; }
+    90% { background-color: #000; }
+    100% { background-color: #fff; }
+}
+
+@keyframes fadeinout {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    70% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@supports (animation-timeline: scroll()) {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    #intro-ennemis {
+        animation-name: changement-couleur;
+        animation-timeline: view();
+        animation-range: entry 100% exit 0%;
+    }
+    .haha {
+        animation-name: fadeinout;
+        animation-timeline: view();
+        animation-range: entry 0% exit 100%;
+    }
+  }
 }

@@ -1,6 +1,6 @@
 #adaptations {
     padding: 50vh 0 10vh 0;
-    &>div {
+    & .scroll-right {
         padding: 10vh 0 10vh 150vw;
         display: flex;
         gap: 150vw;
