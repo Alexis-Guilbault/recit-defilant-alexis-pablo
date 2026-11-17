@@ -14,4 +14,5 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+
 }

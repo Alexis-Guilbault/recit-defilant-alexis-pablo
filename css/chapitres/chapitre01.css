@@ -1,5 +1,19 @@
-.container {
-    background-color: black;
-    width: 50px;
-    height: 75px;
+#intro-batman {
+  background-color: black;
+  margin: 0;
+  & > .container-ch1 {
+    display: flex;
+    padding: 5% 3%;
+    gap: 5%;
+    & > .comic-cover,
+    .text-ch1 {
+      width: 50%;
+      color: white;
+      padding-top: 5%;
+      & > .comic-mouvement {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  }
 }

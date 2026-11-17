@@ -14,4 +14,40 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+
+  
 }
+
+const observer_left = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;   // pas encore visible
+
+    entry.target.classList.add("slide_right");
+    // ou : loadWeather(entry.target);
+
+    observer_left.unobserve(entry.target);    // une seule fois
+  });
+}, {
+  threshold: 1,                          // visible à 100 %
+});
+
+document.querySelectorAll("#intro-allies>div:nth-child(odd)").forEach((card) => {
+  observer_left.observe(card);
+});
+
+const observer_right = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;   // pas encore visible
+
+    entry.target.classList.add("slide_left");
+    // ou : loadWeather(entry.target);
+
+    observer_right.unobserve(entry.target);    // une seule fois
+  });
+}, {
+  threshold: 1,                          // visible à 100 %
+});
+
+document.querySelectorAll("#intro-allies>div:nth-child(even)").forEach((card) => {
+  observer_right.observe(card);
+});

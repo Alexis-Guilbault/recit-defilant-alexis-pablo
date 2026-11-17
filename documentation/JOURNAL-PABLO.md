@@ -55,3 +55,13 @@ https://codepen.io/isladjan/pen/abdyPBw
 - J'ai appris que gsap c'est vraiment une bonne ressource
 - Commencer à faire du HTML et suivre les prochaines étapes (Json)
 - Je n'ai pas encore utilisé d'IA pour la conception des médias. 
+
+---
+
+## Bloc 3 (Prototype)
+
+- J'ai fais mon prototype de mon html/css/js pour mes chapitres 
+- Comment faire mes animations en Js pour que ce soit bien. 
+- J'ai appris que les animations en vrai ne sont pas en soit si long a coder mais qu'il y a beaucoup de logique en soit.
+- Paufiner la page pour la rendre plus belle et arranger les animations pour que ce soit mieux.
+- Je n'ai pas encore utilisé d'IA pour la conception des médias. 
