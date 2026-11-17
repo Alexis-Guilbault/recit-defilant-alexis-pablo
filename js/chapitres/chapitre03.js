@@ -23,8 +23,6 @@ const observer_left = new IntersectionObserver((entries) => {
     if (!entry.isIntersecting) return;   // pas encore visible
 
     entry.target.classList.add("slide_right");
-    // ou : loadWeather(entry.target);
-
     observer_left.unobserve(entry.target);    // une seule fois
   });
 }, {

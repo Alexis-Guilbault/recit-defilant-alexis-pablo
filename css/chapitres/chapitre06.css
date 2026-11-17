@@ -1,6 +1,8 @@
 #adaptations {
+    box-sizing: content-box;
     padding: 50vh 0 10vh 0;
     & .scroll-right {
+        box-sizing: content-box;
         padding: 10vh 0 10vh 150vw;
         display: flex;
         gap: 150vw;
