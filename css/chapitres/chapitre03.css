@@ -2,15 +2,17 @@
     display: flex;
     flex-direction: column;
     width: 100%;
+    padding:4vh 5vw;
 
     &>div {
         display: flex;
         flex-direction: column;
         align-items: center;
         width: 35vw;
+        opacity: 0;
 
         &>img {
-            max-width: 100%;
+            max-height: 50vh;
         }
 
         &:nth-child(even) {
@@ -21,12 +23,14 @@
 
 .slide_left {
     animation-name: slide-left;
-    animation-duration: 2500ms;
+    animation-duration: 500ms;
+    opacity: 1 !important;
 }
 
 .slide_right {
     animation-name: slide-right;
-    animation-duration: 2500ms;
+    animation-duration: 500ms;
+    opacity: 1 !important;
 }
 
 @keyframes slide-left {

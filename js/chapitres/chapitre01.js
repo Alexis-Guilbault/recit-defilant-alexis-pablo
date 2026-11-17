@@ -16,6 +16,16 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
 }
 
+const tl_text = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".text-ch1",
+    start: "top top",
+    end: "+=370%",     // la séquence dure 2 écrans de défilement
+    pin: true,         // la scène reste en place pendant ce temps
+    pinSpacing: false
+  },
+});
+
 /*gsap.fromTo(".container-ch1",{
   backgroundColor :"#838B2F",
 },{
