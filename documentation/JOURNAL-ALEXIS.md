@@ -46,3 +46,24 @@ Faire le HTML (directement dans le document HTML ou dans le JSON selon les consi
 **Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
 
 Pas d'IA utilisé.
+
+# Bloc 3 : Prototype
+**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+
+HTML, CSS et JavaScript de la page web.
+
+**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+
+Faire fonctionner les animations du chapitre 4 : Il a fallu adapter manuellement plusieurs valeurs de padding et de range pour que ça paraisse assez fluide.
+
+**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+
+Comment marche IntersectionObserver.
+
+**Quelle est ma prochaine étape concrète?**
+
+Corriger les animation, intégrer le composant VueJS
+
+**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
+
+Pas d'IA utilisé.
