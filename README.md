@@ -17,3 +17,5 @@ https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_
 | `03penguin.webp` | 4 | ![Batman : the Animated Series](https://villains.fandom.com/wiki/Penguin_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
 | `04catwoman.webp` | 4 | ![Batman : the Animated Series](https://poohsadventures.miraheze.org/wiki/Two-Face_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
 | `05riddler.webp` | 4 | ![Batman : the Animated Series](https://poohsadventures.miraheze.org/wiki/Two-Face_%28DC_Animated_Universe%29)  | Alexis Guilbault | Pas trouvée | Non |
+| `alfred_pennyworth_02` | 3 | [Bande dessinée](https://all-worlds-alliance.fandom.com/wiki/Alfred_Pennyworth) | Nom auteur | Licence Unsplash | Découpé 3 calques |
+| `batgirl_01` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |

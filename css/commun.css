@@ -3,10 +3,11 @@
   font-weight: 400;
   font-style: normal;
 }
-
+ 
 body {
   font-family: "Jolly Lodger";
-  font-size: 3.5vw;
-  overflow-x: clip;
-  padding: 0;
+  font-size: 3vw;
+  margin: 0;
 }
+ 
+ 
