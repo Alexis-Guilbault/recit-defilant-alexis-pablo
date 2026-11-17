@@ -15,3 +15,16 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 }
+
+const tl = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".scroll-right",
+    start: "top top",  // le haut de la scène touche le haut de l'écran
+    end: "+=1500%",     // la séquence dure 2 écrans de défilement
+    pin: true,         // la scène reste en place pendant ce temps
+    scrub: true
+  },
+});
+tl.to(".scroll-right", {
+  x: "-1500vw"
+})
