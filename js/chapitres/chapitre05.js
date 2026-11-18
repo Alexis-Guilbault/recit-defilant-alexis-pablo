@@ -16,3 +16,27 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
 
 }
+
+const tl = gsap.timeline({
+  repeat: -1,
+  repeatDelay: 3.5,
+});
+
+// "{original}" : le texte déjà dans
+// le HTML. Il se brouille, puis
+// se révèle, lettre par lettre.
+tl.to(".intro-dc-text>h2", {
+  duration: 1,
+  scrambleText: {
+    text: "{original}",
+    chars: "010010101001",
+  },
+})
+  .to(".intro-dc-text>p>span", {
+    duration: 2,
+    scrambleText: {
+      text: "{original}",
+      chars: "upperCase",
+      revealDelay: 0.5,
+    },
+  });
