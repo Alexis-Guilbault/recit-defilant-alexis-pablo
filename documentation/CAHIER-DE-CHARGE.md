@@ -36,7 +36,8 @@ Le projet commence avec une présentation de Batman, puis le défilement de la p
 | Chapitres 2, 4, 6 | Alexis | Contenu, intégration, animations |
 | Média animable 1 : Parrallax (Chapitre 2) | Alexis | Préparation et intégration |
 | Média animable 2 : Parrallax (Chapitre 5) | Pablo | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | Pablo | Programmation |
+| Composant Vue : [navigateur de chapitres] | Alexis | Programmation |
+| Composant Vue : [barre de progression] | Pablo | Programmation |
 | *Fetch* externe et dataviz | Alexis | Programmation |
 | Chargement des chapitres (JSON) | Pablo | Programmation |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | Programmation |

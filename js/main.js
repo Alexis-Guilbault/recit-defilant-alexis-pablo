@@ -40,3 +40,16 @@ async function init() {
     chapterModules[index].animate(section, chapter);
   });
 }
+
+import { createNavigation } from "./navigation.js";
+
+const chaptersNodeList = document.querySelectorAll(".chapitre");
+
+const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
+  id: section.id,
+  titre: section.querySelector("h2").textContent,
+}));
+
+console.log(chaptersArr)
+
+window.nav = createNavigation(chaptersArr);
