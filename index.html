@@ -10,6 +10,12 @@
     </style>
   </head>
   <body>
+    <div id="barre-progression" v-cloak>
+      <div
+        class="progression"
+        :style="{ transform: 'scaleX(' + progress + ')' }"
+      ></div>
+    </div>
     <div id="navigation" v-cloak>
       <nav>
         <ul>

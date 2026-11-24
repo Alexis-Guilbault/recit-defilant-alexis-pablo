@@ -42,14 +42,16 @@ async function init() {
 }
 
 import { createNavigation } from "./navigation.js";
+import { createProgressBar } from "./progression.js";
 
 const chaptersNodeList = document.querySelectorAll(".chapitre");
 
 const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
   id: section.id,
-  titre: section.querySelector("h2").textContent,
+  titre: section.name,
 }));
 
 console.log(chaptersArr)
 
 window.nav = createNavigation(chaptersArr);
+window.bar = createProgressBar();
