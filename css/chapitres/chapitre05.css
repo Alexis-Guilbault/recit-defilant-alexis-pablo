@@ -33,6 +33,11 @@
     }
 }
 
+span {
+    color: red;
+}
+
+
 @keyframes calque01 {
     from {
         transform: translateY(-15%);
