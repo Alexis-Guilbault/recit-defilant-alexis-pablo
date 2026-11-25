@@ -29,7 +29,7 @@ tl.to(".intro-dc-text>h2", {
   duration: 1,
   scrambleText: {
     text: "{original}",
-    chars: "010010101001",
+    chars: "0101101",
   },
 })
   .to(".intro-dc-text>p>span", {
