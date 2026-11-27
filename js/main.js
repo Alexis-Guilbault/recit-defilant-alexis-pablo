@@ -10,7 +10,6 @@ import * as ch06 from "./chapitres/chapitre06.js";
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin);
 
-
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
 // Une section par chapitre : le texte (commun à tous),
@@ -20,8 +19,8 @@ function createChapter(chapter, chapterModule) {
   return `
     <section class="chapitre" id="${chapter.id}">
       <h2>${chapter.titre}</h2>
-      ${paragraphs}
-      ${chapterModule.createMedia(chapter)}
+      {paragraphs}
+      {chapterModule.createMedia(chapter)}
     </section>
   `;
 }
@@ -29,6 +28,10 @@ function createChapter(chapter, chapterModule) {
 async function init() {
   // 1. Charger les chapitres (voir « Du JSON aux chapitres »)
   const chapters = await loadChapters();
+
+  chapters.forEach((chapter) => {
+    console.log(chapter.titre + " " + chapter.numero);
+  });
 
   // 2. Le HTML de chaque chapitre, avec le module du même rang
   const recit = document.querySelector("#recit");
@@ -41,6 +44,16 @@ async function init() {
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);
   });
+  console.log(createChapter(chapters[0]));
+}
+
+async function loadChapters() {
+  const response = await fetch("../data/data.json");
+  if (!response.ok) {
+    throw new Error(`Impossible de charger les chapitres (${response.status})`);
+  }
+  const chapters = await response.json();
+  return chapters;
 }
 
 import { createNavigation } from "./navigation.js";
@@ -53,7 +66,7 @@ const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
   titre: section.name,
 }));
 
-console.log(chaptersArr)
-
 window.nav = createNavigation(chaptersArr);
 window.bar = createProgressBar();
+
+init();

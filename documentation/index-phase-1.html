@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'univers du chevalier noir</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Jolly+Lodger&display=swap");
+    </style>
+  </head>
+  <body>
+    <div id="barre-progression" v-cloak>
+      <div
+        class="progression"
+        :style="{ transform: 'scaleX(' + progress + ')' }"
+      ></div>
+    </div>
+    <div id="navigation" v-cloak>
+      <nav>
+        <ul>
+          <li v-for="(chapitre, index) in chapters" :key="chapitre.id"><a :href="'#' + chapitre.id" :class="{actif : activeChapterIndex == index}" @click.prevent="goTo(chapitre.id)"></a></li>
+        </ul>
+      </nav>
+    </div>
+    <main id="recit">
+      <section class="chapitre" id="intro-batman">
+        <div class="container-ch1">
+          <div class="comic-cover">
+            <div class="comic-mouvement">
+              <img src="./assets/images/ch1/comic_cover_01.avif" alt="page couverture comic de batman" />
+              <img src="./assets/images/ch1/comic_cover_02.jpg" alt="page couverture comic de batman" />
+              <img src="./assets/images/ch1/comic_cover_03.webp" alt="page couverture comic de batman" />
+              <img src="./assets/images/ch1/comic_cover_04.jpg" alt="page couverture comic de batman" />
+              <img src="./assets/images/ch1/comic_cover_05.jpg" alt="page couverture comic de batman" />
+              <img src="./assets/images/ch1/comic_cover_06.jpg" alt="page couverture comic de batman" />
+            </div>
+          </div>
+          <p class="text-ch1">
+            Pour comprendre qui est Batman, il faut d'abord savoir d'où il vient. Bruce Wayne est le fils de Thomas et
+            Martha Wayne. Alors qu'il était encore un enfant, ses parents furent assassinés sous ses yeux, le laissant
+            orphelin et héritier d'une immense fortune familiale. Traumatisé par cet événement, Bruce consacre plusieurs
+            années à voyager à travers le monde, à s'entraîner aux arts martiaux et à étudier différents domaines afin de
+            devenir un combattant et un détective exceptionnel. À son retour à Gotham, il décide de lutter contre le crime
+            et la corruption qui rongent sa ville. Au fil des années, il reçoit plusieurs surnoms, comme le Chevalier noir
+            (The Dark Knight), le Plus grand détective du monde (The World's Greatest Detective) et Vengeance.
+          </p>
+        </div>
+      </section>
+      <section class="chapitre" id="intro-gotham">
+        <div class="texte">
+          <h2>Où reside-t-il ?</h2>
+          <p>
+            Bruce Wayne vit dans Gotham City, où la série se passe principalement. Il s’agit d’une ville fictive basée aux États-Unis. (Plus spécifiquement, New
+            Jersey) Le thème centrale qu’expose cette ville est la corruption, plus particulièrement dans la police. Il y a plusieurs familles de crimes (ex.
+            Mafias) dans la ville, tel que la famille Falcone. Certains lieux majeurs de cette ville sont : Le manoir Wayne où réside Bruce Wayne ; Ace
+            Chemicals, entreprise chimique qui fut le lieu où le premier combat entre Batman et Joker (Red Hood dans ce temps) ; Crime Alley, la rue où les
+            parents de Bruce Wayne ont été assassinés et, finalement, l’Asile d’Arkham. Il s’agit d’un asile où les ennemis principaux de Batman se font
+            incarcérés. En tandem avec le thème de corruption, l’asile est extrêmement corrompu et les évasions sont extrêmement fréquentes.
+          </p>
+        </div>
+        <div class="images">
+          <img src="./assets/images/ch2/calque01.png" alt="Île d'Arkham" class="calque-gotham" />
+          <img src="./assets/images/ch2/calque02.png" alt="Asile d'Arham" class="calque-gotham" />
+          <img src="./assets/images/ch2/calque03.png" alt="Grattes-ciels" class="calque-gotham" />
+          <img src="./assets/images/ch2/calque04.png" alt="Bat-Signal" class="calque-gotham" />
+        </div>
+      </section>
+      <section class="chapitre" id="intro-allies">
+        <div>
+          <img src="./assets/images/ch3/alfred_pennyworth_02.webp" alt="image d'Alfred Pennyworth" />
+          <p>
+            Alfred est le majordome de la famille Wayne, mais il est bien plus
+            qu'un simple employé pour Bruce. Il agit comme une figure
+            paternelle, un confident et un soutien indispensable dans sa mission
+            de protéger Gotham.
+          </p>
+        </div>
+        <div>
+          <img src="./assets/images/ch3/dick_grayson_01.png" alt="image de Dick Grayson" />
+          <p>
+            Dick Grayson est le premier Robin et le partenaire de Batman dans sa
+            lutte contre le crime. Ancien acrobate de cirque, il a été recueilli
+            par Bruce Wayne après le meurtre de ses parents et est devenu par la
+            suite le héros connu sous le nom de Nightwing.
+          </p>
+        </div>
+        <div>
+          <img src="./assets/images/ch3/gordon_01.webp" alt="image de Jim Gordon" />
+          <p>
+            Jim Gordon est le commissaire de police de Gotham et l'un des rares
+            policiers en qui Batman a entièrement confiance. Il collabore
+            régulièrement avec lui pour combattre la criminalité et faire régner
+            la justice dans la ville.
+          </p>
+        </div>
+        <div>
+          <img src="./assets/images/ch3/batgirl_01.png" alt="image de Batgirl" />
+          <p>
+            Barbara Gordon est la fille du commissaire Jim Gordon et une alliée
+            importante de Batman. Sous l'identité de Batgirl, elle combat le
+            crime à Gotham grâce à ses talents de combattante et à son
+            intelligence, avant de devenir également connue sous le nom
+            d'Oracle.
+          </p>
+        </div>
+      </section>
+      <section class="chapitre" id="intro-ennemis">
+        <div class="hahas">
+          <div class="up-right haha">
+            <p>Ha...</p>
+            <p>Ha...</p>
+            <p>Ha...</p>
+          </div>
+          <div class="down-left haha">
+            <p>Ha...</p>
+            <p>Ha...</p>
+            <p>Ha...</p>
+          </div>
+        </div>
+        <div class="joker villain">
+          <img src="./assets/images/ch4/01joker.webp" alt="Image du Joker" width: 326px; max-height: 571px; height: 571px; />
+          <div>
+            <h2>Joker</h2>
+            <p>
+              Un criminel fou qui utilise ses connaissances en chimie pour développer des poisons et gadgets spéciaux liés au cirque ou à des accessoires de
+              clowns.
+            </p>
+          </div>
+        </div>
+        <div class="two-face villain">
+          <img src="./assets/images/ch4/02two-face.png" alt="Image de Double-Face" />
+          <div>
+            <h2>Double-Face</h2>
+            <p>
+              Un ancien procureur qui a tombé dans la folie après avoir été défiguré par un criminel. Il utilise une pièce pour déterminer s'il fait le bien
+              (côté propre) ou le mal (côté défiguré).
+            </p>
+          </div>
+        </div>
+        <div class="penguin villain">
+          <img src="./assets/images/ch4/03penguin.webp" alt="Image du Pingouin" />
+          <div>
+            <h2>Pingouin</h2>
+            <p>Chef criminel ayant été élevé par des manchots. Il les utilise dans ses crimes, entre autre pour y attacher des bombes.</p>
+          </div>
+        </div>
+        <div class="catwoman villain">
+          <img src="./assets/images/ch4/04catwoman.webp" alt="Image de Catwoman" />
+          <div>
+            <h2>Catwoman</h2>
+            <p>
+              Bandit neutre agissant comme intérêt romantique pour Bruce Wayne dans plusieurs histoires. Elle fait des crimes autour des chats, et vole souvent
+              des objets tels que des bijoux.
+            </p>
+          </div>
+        </div>
+        <div class="riddler villain">
+          <img src="./assets/images/ch4/05riddler.webp" alt="Image du Sphinx" />
+          <div>
+            <h2>Sphinx</h2>
+            <p>
+              Génie criminel qui défie Batman en donnant des indices vagues de ses crimes et force le justicier à résoudre des énigmes pour résoudre ses crimes.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="chapitre" id="intro-dc">
+        <div class="bg-batcave">
+  
+          <div class="membre-ligue1 image">
+            <div><img src="./assets/images/ch5/flash_02.webp" alt="Image de Flash"></div>
+            <div><img src="./assets/images/ch5/green_lantern.webp" alt="Image de Green Lantern"></div>
+            <div><img src="./assets/images/ch5/aquaman.png" alt="Image d'Aquaman"></div>
+          </div>
+          <div class="intro-dc-text">
+            <h2>L'impact de Batman dans l'univers DC</h2>
+            <p>
+              L'influence de Batman dans l'univers DC dépasse largement les frontières de Gotham City. Son rôle au sein de
+              la
+              Justice League est particulièrement important, puisqu'il collabore avec des héros possédant des pouvoirs
+              extraordinaires, comme <span>Superman, Wonder Woman et Flash</span>. Même sans superpouvoirs, il arrive à se démarquer
+              grâce
+              à son intelligence, ses stratégies et sa capacité à anticiper les actions de ses adversaires. Il agit
+              souvent
+              comme le stratège de l'équipe et joue un rôle essentiel dans la préparation des missions et des combats
+              contre
+              des menaces majeures. Sa méfiance et sa prudence peuvent parfois créer des tensions avec les autres membres,
+              mais elles permettent aussi à la Ligue de mieux se préparer aux dangers qu'elle doit affronter. Batman
+              apporte
+              une perspective différente au groupe et démontre que la force ne repose pas uniquement sur les pouvoirs
+              physiques. Son influence fait de lui un membre important de la Justice League et prouve qu'un héros sans
+              superpouvoirs peut contribuer à protéger l'ensemble de l'univers DC.
+            </p>
+          </div>
+          <div class="membre-ligue2 image">
+            <div><img src="./assets/images/ch5/superman.png" alt="Image de Superman"></div>
+            <div><img src="./assets/images/ch5/wonder_woman_01.webp" alt="Image de Wonder Woman"></div>
+            <div><img src="./assets/images/ch5/martian_manhunter.webp" alt="Image de Martin Manhunter"></div>
+          </div>
+  
+        </div>
+  
+      </section>
+      <section class="chapitre" id="adaptations">
+        <h2>Les adaptations de Batman</h2>
+        <div class="scroll-right">
+          <div>
+            <img src="./assets/images/ch6/01Batman1966.jpg" alt="Poster de la série Batman de 1966" />
+            <div>
+              <h3>Batman (1966)</h3>
+              <p>Forme : Série télévisée</p>
+              <p>Nombre d'épisodes : 120</p>
+              <p>Réalisateur : William Dozier</p>
+              <p>Acteur de Batman : Adam West</p>
+            </div>
+          </div>
+          <div>
+            <img src="./assets/images/ch6/02Batman1989.webp" alt="Poster du film Batman de 1989" />
+            <div>
+              <h3>Batman (1989)</h3>
+              <p>Forme : Film</p>
+              <p>Réalisateur : Tim Burton</p>
+              <p>Acteur de Batman : Michael Keaton</p>
+              <p>Box Office : 411.6 millions $</p>
+            </div>
+          </div>
+          <div>
+            <img src="./assets/images/ch6/03batman-animated-series.webp" alt="Poster de la série Batman animée de 1992" />
+            <div>
+              <h3>Batman : The Animated Series (1992)</h3>
+              <p>Forme : Série d'animation</p>
+              <p>Nombre d'épisodes : 120</p>
+              <p>Réalisateur : Andrea Romano</p>
+              <p>Doubleur de Batman : Kevin Conroy</p>
+            </div>
+          </div>
+          <div>
+            <img src="./assets/images/ch6/04dark-knight.jpg" alt="Poster du film «Le chevalier noir» de 2008" />
+            <div>
+              <h3>Le chevalier noir (2008)</h3>
+              <p>Forme : Film</p>
+              <p>Réalisateur : Christopher Nolan</p>
+              <p>Acteur de Batman : Christian Bale</p>
+              <p>Box Office : 1.009 milliard $</p>
+            </div>
+          </div>
+          <div>
+            <img src="./assets/images/ch6/05arkham-asylum.jpg" alt="Poster du jeu vidéo Batman : Arkham Asylum de 2009" />
+            <div>
+              <h3>Batman : Arkham Asylum (2009)</h3>
+              <p>Forme : Jeu Vidéo</p>
+              <p>Réalisateur : Sefton Hill</p>
+              <p>Console : PS3, Xbox 360, Windows, MacOS, PS4, Xbox One, Nintendo Switch</p>
+              <p>Genre : Action-aventure</p>
+            </div>
+          </div>
+          <div>
+            <img src="./assets/images/ch6/06the-batman.jpg" alt="Poster du film «The Batman» de 2022" />
+            <div>
+              <h3>Le Batman (2022)</h3>
+              <p>Forme : Film</p>
+              <p>Réalisateur : Matt Reeves</p>
+              <p>Acteur de Batman : Robert Pattinson</p>
+              <p>Box Office : 772.3 millions $</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- GSAP 3.13 : tous les plugins sont gratuits depuis cette version -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+    <!-- type="module" : main.js peut importer les fichiers des chapitres -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
