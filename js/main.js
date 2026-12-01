@@ -39,11 +39,15 @@ async function init() {
     .map((chapter, index) => createChapter(chapter, chapterModules[index]))
     .join("");
 
+  // Attendre que les polices soient chargées
+  await document.fonts.ready;
+
   // 3. Puis, chaque chapitre anime sa propre section
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);
   });
+  ScrollTrigger.refresh();
   console.log(createChapter(chapters[0]));
 }
 
