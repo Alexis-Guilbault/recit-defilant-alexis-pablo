@@ -7,6 +7,10 @@ import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
 
+
+import { createNavigation } from "./navigation.js";
+import { createProgressBar } from "./progression.js";
+
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin);
 
@@ -19,8 +23,7 @@ function createChapter(chapter, chapterModule) {
   return `
     <section class="chapitre" id="${chapter.id}">
       <h2>${chapter.titre}</h2>
-      {paragraphs}
-      {chapterModule.createMedia(chapter)}
+      ${chapterModule.createMedia(chapter)}
     </section>
   `;
 }
@@ -48,7 +51,6 @@ async function init() {
     chapterModules[index].animate(section, chapter);
   });
   ScrollTrigger.refresh();
-  console.log(createChapter(chapters[0]));
 }
 
 async function loadChapters() {
@@ -60,8 +62,9 @@ async function loadChapters() {
   return chapters;
 }
 
-import { createNavigation } from "./navigation.js";
-import { createProgressBar } from "./progression.js";
+init();
+
+
 
 const chaptersNodeList = document.querySelectorAll(".chapitre");
 
@@ -73,4 +76,4 @@ const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
 window.nav = createNavigation(chaptersArr);
 window.bar = createProgressBar();
 
-init();
+

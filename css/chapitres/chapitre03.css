@@ -1,36 +1,52 @@
 #intro-allies {
-    display: flex;
-    flex-direction: column;
-    width: 100vw;
-    padding:4vh 5vw;
+    width: 100%;
+    padding: 4vh 5vw;
 
-    &>div {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 35vw;
-        opacity: 0;
+    .container-allies {
+        width: 100%;
 
-        &>img {
-            max-height: 50vh;
-        }
+        .allies {
+            display: flex;
+            flex-direction: column;
+            gap: 5vh;
+            width: 100%;
 
-        &:nth-child(even) {
-            align-self: flex-end;
+            .card {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 55%;
+                opacity: 0;
+
+                img {
+                    height: 60vh;
+                    max-width: 100%;
+                    width: auto;
+                    object-fit: contain;
+                }
+
+                p {
+                    text-align: center;
+                }
+
+                &:nth-child(odd) {
+                    align-self: flex-start;
+                }
+
+                &:nth-child(even) {
+                    align-self: flex-end;
+                }
+            }
         }
     }
 }
 
 .slide_left {
-    animation-name: slide-left;
-    animation-duration: 500ms;
-    opacity: 1 !important;
+    animation: slide-left 500ms ease-out forwards;
 }
 
 .slide_right {
-    animation-name: slide-right;
-    animation-duration: 500ms;
-    opacity: 1 !important;
+    animation: slide-right 500ms ease-out forwards;
 }
 
 @keyframes slide-left {
