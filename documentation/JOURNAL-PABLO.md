@@ -65,3 +65,13 @@ https://codepen.io/isladjan/pen/abdyPBw
 - J'ai appris que les animations en vrai ne sont pas en soit si long a coder mais qu'il y a beaucoup de logique en soit.
 - Paufiner la page pour la rendre plus belle et arranger les animations pour que ce soit mieux.
 - Je n'ai pas encore utilisé d'IA pour la conception des médias. 
+
+---
+
+## Bloc 4 (Beta)
+
+- J'ai fais mes données json et mon html en js. 
+- Faire mon html en js, je suis parti sur une direction qui n'était pas mauvaise mais qui à fait en sorte que je complique mon code. 
+- J'ai compris comment bien utiliser et intégrer des données json dans mon js.
+- Paufiner la page pour la rendre plus belle et arranger les animations pour que ce soit mieux.
+- Je n'ai pas encore utilisé d'IA pour la conception des médias. 
