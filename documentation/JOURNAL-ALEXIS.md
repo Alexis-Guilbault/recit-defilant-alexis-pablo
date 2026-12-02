@@ -67,3 +67,26 @@ Corriger les animation, intégrer le composant VueJS
 **Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
 
 Pas d'IA utilisé.
+
+# Bloc 4 : Beta
+**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+
+Passage de la phase 1 à la phase 2. Intégration de l'Api, composante VueJS (composante de navigation)
+
+**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+
+Faire le passage du HTML au JSON. Pour une raison qui m'est étrangère, ce concept m'a été totalement incompréhensible avant qu'il fonctionne et que je réalise que c'était beaucoup plus simple.
+
+Heureusement, Pablo m'a aidé pour cette partie.
+
+**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+
+L'intégration d'APIs dans le web.
+
+**Quelle est ma prochaine étape concrète?**
+
+Responsive
+
+**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
+
+Pas d'IA utilisé.

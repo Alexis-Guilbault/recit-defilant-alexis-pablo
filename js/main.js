@@ -7,7 +7,6 @@ import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
 
-
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./progression.js";
 
@@ -64,14 +63,11 @@ async function loadChapters() {
 
 init();
 
-import { createNavigation } from "./navigation.js";
-import { createProgressBar } from "./progression.js";
-
 const chaptersNodeList = document.querySelectorAll(".chapitre");
 
 const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
   id: section.id,
-  titre: section.name,
+  titre: section.getAttribute("name"),
 }));
 
 window.nav = createNavigation(chaptersArr);
