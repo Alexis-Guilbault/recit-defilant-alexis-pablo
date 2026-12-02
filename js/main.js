@@ -7,7 +7,6 @@ import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
 
-
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./progression.js";
 
@@ -21,8 +20,7 @@ const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 function createChapter(chapter, chapterModule) {
   // ... les paragraphes (voir « Du JSON aux chapitres », étape 3)
   return `
-    <section class="chapitre" id="${chapter.id}">
-      <h2>${chapter.titre}</h2>
+    <section class="chapitre" id="${chapter.id}" name="${chapter.titre}">
       ${chapterModule.createMedia(chapter)}
     </section>
   `;
@@ -47,6 +45,7 @@ async function init() {
 
   // 3. Puis, chaque chapitre anime sa propre section
   chapters.forEach((chapter, index) => {
+
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);
   });
@@ -64,16 +63,12 @@ async function loadChapters() {
 
 init();
 
-
-
 const chaptersNodeList = document.querySelectorAll(".chapitre");
 
 const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
   id: section.id,
-  titre: section.name,
+  titre: section.getAttribute("name"),
 }));
 
 window.nav = createNavigation(chaptersArr);
 window.bar = createProgressBar();
-
-
