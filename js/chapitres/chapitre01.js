@@ -4,27 +4,23 @@
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
-  
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-   const images = chapter.medias.map((media) => `
-    <img src="${media.src}" alt="${media.alt}">
-  `).join("");
 
   return `
-    <div class="container-ch1">
-
-      <div class="comic-cover">
-        <div class="comic-mouvement">
-          ${images}
+        <div class="container-ch1">
+          <div class="comic-cover">
+            <div class="comic-mouvement">
+              <img src="${chapter.medias[0].src}" alt="${chapter.medias[0].alt}" />
+              <img src="${chapter.medias[1].src}" alt="${chapter.medias[1].alt}"/>
+              <img src="${chapter.medias[2].src}" alt="${chapter.medias[2].alt}" />
+              <img src="${chapter.medias[3].src}" alt="${chapter.medias[3].alt}"/>
+              <img src="${chapter.medias[4].src}" alt="${chapter.medias[4].alt}"/>
+              <img src="${chapter.medias[5].src}" alt="${chapter.medias[5].alt}"/>
+            </div>
+          </div>
+          <p class="text-ch1">
+            ${chapter.texte}
+          </p>
         </div>
-      </div>
-
-      <div class="text-ch1">
-        <h2>${chapter.titre}</h2>
-        <p>${chapter.texte}</p>
-      </div>
-
-    </div>
   `;
 }
 

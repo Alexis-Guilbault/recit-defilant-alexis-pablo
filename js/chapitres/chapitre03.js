@@ -5,25 +5,32 @@
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  const cartes = chapter.texte.map((texte, index) => {
-    const media = chapter.medias[index];
 
     return `
-      <div class="card">
-        <img src="${media.src}" alt="${media.alt}">
-        <p>${texte}</p>
-      </div>
-    `;
-  }).join("");
-  console.log("Cartes générées :", cartes);
-
-  return `
-    <div class="container-allies">
-      
-      <div class="allies">
-        ${cartes}
-      </div>
-    </div>
+        <div>
+          <img src="${chapter.medias[0].src}" alt="${chapter.medias[0].alt}" />
+          <p>
+            ${chapter.texte[0]}
+          </p>
+        </div>
+        <div>
+          <img src="${chapter.medias[1].src}" alt="${chapter.medias[1].alt}"/>
+          <p>
+            ${chapter.texte[1]}
+          </p>
+        </div>
+        <div>
+          <img src="${chapter.medias[2].src}" alt="${chapter.medias[2].alt}"/>
+          <p>
+            ${chapter.texte[2]}
+          </p>
+        </div>
+        <div>
+          <img src="${chapter.medias[3].src}" alt="${chapter.medias[3].alt}" />
+          <p>
+            ${chapter.texte[3]}
+          </p>
+        </div>
   `;
 }
 
@@ -33,31 +40,42 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const cartes = section.querySelectorAll(".card");
+const observer_left = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;   // pas encore visible
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-
-      if (!entry.isIntersecting) return;
-
-      const index = Array.from(cartes).indexOf(entry.target);
-
-      if (index % 2 === 0) {
-        entry.target.classList.add("slide_right");
-      } else {
-        entry.target.classList.add("slide_left");
-      }
-
-      observer.unobserve(entry.target);
-    });
-  }, {
-    threshold: 0.2
+    entry.target.classList.add("slide_right");
+    observer_left.unobserve(entry.target);    // une seule fois
   });
+}, {
+  threshold: 1,                          // visible à 100 %
+});
 
-  cartes.forEach((carte) => {
-    observer.observe(carte);
+document.querySelectorAll("#intro-allies>div:nth-child(odd)").forEach((card) => {
+  observer_left.observe(card);
+});
+
+const observer_right = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;   // pas encore visible
+
+    entry.target.classList.add("slide_left");
+    // ou : loadWeather(entry.target);
+
+    observer_right.unobserve(entry.target);    // une seule fois
   });
+}, {
+  threshold: 1,                          // visible à 100 %
+});
+
+document.querySelectorAll("#intro-allies>div:nth-child(even)").forEach((card) => {
+  observer_right.observe(card);
+});
+  
 }
+
+
+
 
 //const observer_left = new IntersectionObserver((entries) => {
 //entries.forEach((entry) => {
