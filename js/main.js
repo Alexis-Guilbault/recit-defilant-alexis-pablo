@@ -47,6 +47,7 @@ async function init() {
 
   // 3. Puis, chaque chapitre anime sa propre section
   chapters.forEach((chapter, index) => {
+
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);
   });
@@ -63,7 +64,6 @@ async function loadChapters() {
 }
 
 init();
-
 
 
 const chaptersNodeList = document.querySelectorAll(".chapitre");
