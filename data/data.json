@@ -26,7 +26,7 @@
     { "type": "image", "src": "assets/images/ch2/calque01.png", "alt": "" },
     { "type": "image", "src": "assets/images/ch2/calque02.png", "alt": "" },
     { "type": "image", "src": "assets/images/ch2/calque03.png", "alt": "" },
-    { "type": "image", "src": "assets/images/ch2/calque04.png", "alt": "" },
+    { "type": "image", "src": "assets/images/ch2/calque04.png", "alt": "" }
   ]
 },
 {
@@ -40,7 +40,7 @@
     { "type": "image", "src": "assets/images/ch3/alfred_pennyworth_02.webp", "alt": "Image d'Alfred Pennyworth" },
     { "type": "image", "src": "assets/images/ch3/dick_grayson_01.png", "alt": "Image de Robin" },
     { "type": "image", "src": "assets/images/ch3/gordon_01.webp", "alt": "Image du commissaire Gordon" },
-    { "type": "image", "src": "assets/images/ch3/batgirl_01.png", "alt": "Image de Batgirl" },
+    { "type": "image", "src": "assets/images/ch3/batgirl_01.png", "alt": "Image de Batgirl" }
   ]
 },
 {
@@ -56,7 +56,7 @@
     { "type": "image", "src": "assets/images/ch4/02two-face.png", "alt": "Image de Double Face" },
     { "type": "image", "src": "assets/images/ch4/03penguin.webp", "alt": "Image du Pingouin" },
     { "type": "image", "src": "assets/images/ch4/04catwoman.webp", "alt": "Image de Catwoman" },
-    { "type": "image", "src": "assets/images/ch4/05riddler.webp", "alt": "Image du Sphinx" },
+    { "type": "image", "src": "assets/images/ch4/05riddler.webp", "alt": "Image du Sphinx" }
   ]
 },
 {
@@ -73,79 +73,19 @@
     { "type": "image", "src": "assets/images/ch5/aquaman.png", "alt": "Image d'Aquaman" },
     { "type": "image", "src": "assets/images/ch5/superman.png", "alt": "Image de Superman" },
     { "type": "image", "src": "assets/images/ch5/wonder_woman_01.webp", "alt": "Image de Wonder Woman" },
-    { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"},
+    { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"}
   ]
 },
-      /*<section class="chapitre" id="adaptations">
-        <h2>Les adaptations de Batman</h2>
-        <div class="scroll-right">
-          <div>
-            <img src="./assets/images/ch6/01Batman1966.jpg" alt="Poster de la série Batman de 1966" />
-            <div>
-              <h3>Batman (1966)</h3>
-              <p>Forme : Série télévisée</p>
-              <p>Nombre d'épisodes : 120</p>
-              <p>Réalisateur : William Dozier</p>
-              <p>Acteur de Batman : Adam West</p>
-            </div>
-          </div>
-          <div>
-            <img src="./assets/images/ch6/02Batman1989.webp" alt="Poster du film Batman de 1989" />
-            <div>
-              <h3>Batman (1989)</h3>
-              <p>Forme : Film</p>
-              <p>Réalisateur : Tim Burton</p>
-              <p>Acteur de Batman : Michael Keaton</p>
-              <p>Box Office : 411.6 millions $</p>
-            </div>
-          </div>
-          <div>
-            <img src="./assets/images/ch6/03batman-animated-series.webp" alt="Poster de la série Batman animée de 1992" />
-            <div>
-              <h3>Batman : The Animated Series (1992)</h3>
-              <p>Forme : Série d'animation</p>
-              <p>Nombre d'épisodes : 120</p>
-              <p>Réalisateur : Andrea Romano</p>
-              <p>Doubleur de Batman : Kevin Conroy</p>
-            </div>
-          </div>
-          <div>
-            <img src="./assets/images/ch6/04dark-knight.jpg" alt="Poster du film «Le chevalier noir» de 2008" />
-            <div>
-              <h3>Le chevalier noir (2008)</h3>
-              <p>Forme : Film</p>
-              <p>Réalisateur : Christopher Nolan</p>
-              <p>Acteur de Batman : Christian Bale</p>
-              <p>Box Office : 1.009 milliard $</p>
-            </div>
-          </div>
-          <div>
-            <img src="./assets/images/ch6/05arkham-asylum.jpg" alt="Poster du jeu vidéo Batman : Arkham Asylum de 2009" />
-            <div>
-              <h3>Batman : Arkham Asylum (2009)</h3>
-              <p>Forme : Jeu Vidéo</p>
-              <p>Réalisateur : Sefton Hill</p>
-              <p>Console : PS3, Xbox 360, Windows, MacOS, PS4, Xbox One, Nintendo Switch</p>
-              <p>Genre : Action-aventure</p>
-            </div>
-          </div>
-          <div>
-            <img src="./assets/images/ch6/06the-batman.jpg" alt="Poster du film «The Batman» de 2022" />
-            <div>
-              <h3>Le Batman (2022)</h3>
-              <p>Forme : Film</p>
-              <p>Réalisateur : Matt Reeves</p>
-              <p>Acteur de Batman : Robert Pattinson</p>
-              <p>Box Office : 772.3 millions $</p>
-            </div>
-          </div>
-        </div>
-      </section>*/
 {
   "id": "adaptations",
   "titre": "Les adaptations de Batman",
   "sous-titres": ["Batman (1966)", "Batman (1989)", "Batman : The Animated Series (1992)", "Le chevalier noir (2008)", "Arkham Asylum (2009)","Le Batman (2022)"],
-  "texte": ["", "", "", "", "", ""],
+  "texte": [["Forme : Série télévisée", "Nombre d'épisodes : 120", "Réalisateur : William Dozier", "Acteur de Batman : Adam West"],
+  ["Forme : Film", "Réalisateur : Tim Burton", "Acteur de Batman : Michael Keaton", "Box Office : 411.6 millions $"],
+  ["Forme : Série d'animation", "Nombre d'épisodes : 120", "Réalisateur : Andrea Romano", "Doubleur de Batman : Kevin Conroy"],
+  ["Forme : Film", "Réalisateur : Christopher Nolan", "Acteur de Batman : Christian Bale", "Box Office : 1.009 milliard $"],
+  ["Forme : Forme : Jeu Vidéo", "Réalisateur : Sefton Hill", "Console : PS3, Xbox 360, Windows, MacOS, PS4, Xbox One, Nintendo Switch", "Genre : Action-aventure"],
+  ["Forme : Film", "Réalisateur : Matt Reeves", "Acteur de Batman : Robert Pattinson", "Box Office : 772.3 millions $"]],
   "type":"pin-x",
   "numero":6,
   "responsable":"Alexis",
@@ -156,7 +96,7 @@
     { "type": "image", "src": "assets/images/ch5/aquaman.png", "alt": "Image d'Aquaman" },
     { "type": "image", "src": "assets/images/ch5/superman.png", "alt": "Image de Superman" },
     { "type": "image", "src": "assets/images/ch5/wonder_woman_01.webp", "alt": "Image de Wonder Woman" },
-    { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"},
+    { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"}
   ]
-},
+}
 ]
