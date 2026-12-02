@@ -23,10 +23,10 @@
   "numero":2,
   "responsable":"Alexis",
   "medias": [
-    { "type": "image", "src": "assets/images/ch2/calque01.png", "alt": "" },
-    { "type": "image", "src": "assets/images/ch2/calque02.png", "alt": "" },
-    { "type": "image", "src": "assets/images/ch2/calque03.png", "alt": "" },
-    { "type": "image", "src": "assets/images/ch2/calque04.png", "alt": "" }
+    { "type": "image", "src": "assets/images/ch2/calque01.png", "alt":"Île d'Arkham" },
+    { "type": "image", "src": "assets/images/ch2/calque02.png", "alt":"Asile d'Arkham" },
+    { "type": "image", "src": "assets/images/ch2/calque03.png", "alt":"Grattes-ciels" },
+    { "type": "image", "src": "assets/images/ch2/calque04.png", "alt":"Bat-Signal" }
   ]
 },
 {
@@ -46,7 +46,7 @@
 {
   "id": "intro-ennemis",
   "titre": "Les ennemis de Batman",
-  "sous-titres": ["Joker", "Double-Face", "Pingouin", "Catwoman", "Sphinx"],
+  "soustitres": ["Joker", "Double-Face", "Pingouin", "Catwoman", "Sphinx"],
   "texte": ["Un criminel fou qui utilise ses connaissances en chimie pour développer des poisons et gadgets spéciaux liés au cirque ou à des accessoires de clowns.","Un ancien procureur qui a tombé dans la folie après avoir été défiguré par un criminel. Il utilise une pièce pour déterminer s'il fait le bien (côté propre) ou le mal (côté défiguré).","Chef criminel ayant été élevé par des manchots. Il les utilise dans ses crimes, entre autre pour y attacher des bombes.","Bandit neutre agissant comme intérêt romantique pour Bruce Wayne dans plusieurs histoires. Elle fait des crimes autour des chats, et vole souvent des objets tels que des bijoux.","Génie criminel qui défie Batman en donnant des indices vagues de ses crimes et force le justicier à résoudre des énigmes pour résoudre ses crimes."],
   "type":"pin",
   "numero":4,
@@ -79,7 +79,7 @@
 {
   "id": "adaptations",
   "titre": "Les adaptations de Batman",
-  "sous-titres": ["Batman (1966)", "Batman (1989)", "Batman : The Animated Series (1992)", "Le chevalier noir (2008)", "Arkham Asylum (2009)","Le Batman (2022)"],
+  "soustitres": ["Batman (1966)", "Batman (1989)", "Batman : The Animated Series (1992)", "Le chevalier noir (2008)", "Arkham Asylum (2009)","Le Batman (2022)"],
   "texte": [["Forme : Série télévisée", "Nombre d'épisodes : 120", "Réalisateur : William Dozier", "Acteur de Batman : Adam West"],
   ["Forme : Film", "Réalisateur : Tim Burton", "Acteur de Batman : Michael Keaton", "Box Office : 411.6 millions $"],
   ["Forme : Série d'animation", "Nombre d'épisodes : 120", "Réalisateur : Andrea Romano", "Doubleur de Batman : Kevin Conroy"],
@@ -90,13 +90,12 @@
   "numero":6,
   "responsable":"Alexis",
   "medias": [
-    { "type": "image", "src": "assets/images/ch5/batcave_01.png", "alt": "Image de la Batcave" },
-    { "type": "image", "src": "assets/images/ch5/flash_02.webp", "alt": "Image de Flash" },
-    { "type": "image", "src": "assets/images/ch5/green_lantern.webp", "alt": "Image de Green Lantern" },
-    { "type": "image", "src": "assets/images/ch5/aquaman.png", "alt": "Image d'Aquaman" },
-    { "type": "image", "src": "assets/images/ch5/superman.png", "alt": "Image de Superman" },
-    { "type": "image", "src": "assets/images/ch5/wonder_woman_01.webp", "alt": "Image de Wonder Woman" },
-    { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"}
+    { "type": "image", "src": "assets/images/ch6/01Batman1966.jpg", "alt": "Image de la série télévisée Batman (1966)" },
+    { "type": "image", "src": "assets/images/ch6/02Batman1989.webp", "alt": "Image du film Batman (1989)" },
+    { "type": "image", "src": "assets/images/ch6/03batman-animated-series.webp", "alt": "Image de la série animée Batman (1992)" },
+    { "type": "image", "src": "assets/images/ch6/04dark-knight.jpg", "alt": "Image du Chevalier Noir (2008)" },
+    { "type": "image", "src": "assets/images/ch6/05arkham-asylum.jpg", "alt": "Image du jeu Arkham Asylum (2009)" },
+    { "type": "image", "src": "assets/images/ch6/06the-batman.jpg", "alt": "Image de Le Batman (2022)" }
   ]
 }
 ]
