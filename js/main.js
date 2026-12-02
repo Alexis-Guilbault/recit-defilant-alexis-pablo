@@ -53,7 +53,7 @@ async function init() {
 }
 
 async function loadChapters() {
-  const response = await fetch("/data/data.json");
+  const response = await fetch("./data/data.json");
   if (!response.ok) {
     throw new Error(`Impossible de charger les chapitres (${response.status})`);
   }
