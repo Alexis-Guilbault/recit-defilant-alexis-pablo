@@ -7,6 +7,10 @@ import * as ch04 from "./chapitres/chapitre04.js";
 import * as ch05 from "./chapitres/chapitre05.js";
 import * as ch06 from "./chapitres/chapitre06.js";
 
+
+import { createNavigation } from "./navigation.js";
+import { createProgressBar } from "./progression.js";
+
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin);
 
@@ -47,7 +51,6 @@ async function init() {
     chapterModules[index].animate(section, chapter);
   });
   ScrollTrigger.refresh();
-  console.log(createChapter(chapters[0]));
 }
 
 async function loadChapters() {
