@@ -24,4 +24,11 @@ https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_
 | `05arkham-asylum.jpg` | 6 | ![Poster du jeu](https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum)  | Alexis Guilbault | Pas trouvée | Non |
 | `06the-batman.jpg` | 6 | ![Poster du film](https://en.wikipedia.org/wiki/The_Batman_%28film%29)  | Alexis Guilbault | Pas trouvée | Non |
 | `alfred_pennyworth_02` | 3 | [Bande dessinée](https://all-worlds-alliance.fandom.com/wiki/Alfred_Pennyworth) | Nom auteur | Licence Unsplash | Découpé 3 calques |
-| `batgirl_01` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_01` | 3 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_02` | 1 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_03` | 1 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_04` | 1 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_05` | 1 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+| `comic_cover_06` | 1 | Firefly | Généré par IA | : | Vectorisé, groupes nommés |
+
+
