@@ -32,25 +32,20 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  // Vos animations ici : IntersectionObserver, GSAP...
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
   const tl = gsap.timeline({
-  repeat: -1,
-  repeatDelay: 3.5,
-});
-
-// "{original}" : le texte déjà dans
-// le HTML. Il se brouille, puis
-// se révèle, lettre par lettre.
-tl.to(".intro-dc-text>h2", {
-  duration: 1,
-  scrambleText: {
-    text: "{original}",
-    chars: "0101101",
-  },
-})
-  .to(".intro-dc-text>p>span", {
+    scrollTrigger: {
+      trigger: ".intro-dc-text",
+      start: "top top",
+      end: "bottom center"
+    },
+  });
+  tl.to(".intro-dc-text>h2", {
+    duration: 1,
+    scrambleText: {
+      text: "{original}",
+      chars: "0101101",
+    },
+  }).to(".intro-dc-text>p>span", {
     duration: 2,
     scrambleText: {
       text: "{original}",
@@ -58,6 +53,4 @@ tl.to(".intro-dc-text>h2", {
       revealDelay: 0.5,
     },
   });
-
 }
-
