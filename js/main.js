@@ -37,6 +37,7 @@ async function init() {
   await document.fonts.ready;
 
   chapters.forEach((chapter, index) => {
+
     const section = document.getElementById(chapter.id);
 
     chapterModules[index].animate(section, chapter);
@@ -44,6 +45,18 @@ async function init() {
 
   ScrollTrigger.refresh();
 
+  // Mouvement réduit : chaque animation saute à sa fin
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  ScrollTrigger.getAll().forEach((st) => {
+    const anim = st.animation;
+    st.kill(true, true); // retire le pin, garde l'animation
+    if (anim) anim.progress(1); // l'animation saute à sa fin
+  });
+  // Les animations sans ScrollTrigger (ex. une boucle)
+  gsap.globalTimeline.getChildren().forEach((t) => {
+    t.progress(1).pause();
+  });
+}
   const chaptersNodeList = document.querySelectorAll(".chapitre");
 
   const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
@@ -66,3 +79,7 @@ async function loadChapters() {
 }
 
 init();
+
+
+
+
