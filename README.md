@@ -31,8 +31,8 @@ https://www.figma.com/design/rrR964BsTOOmtJR4onWqOR/storyboard_guilbault_alexis_
 | `aquaman.png` | 5 | [Aquaman](https://en.wikipedia.org/wiki/Aquaman) | Pablo Pereira | Pas trouvée | Non |
 | `flash_02.webp` | 5 | [Flash](https://vsdebating.fandom.com/wiki/Flash_(Barry_Allen)) | Pablo Pereira | Pas trouvée | Non |
 | `martian_manhunter.webp` | 5 | [Martian Manhunter](https://vsdebating.fandom.com/wiki/Flash_(Barry_Allen)) | Pablo Pereira | Pas trouvée | Non |
-| `superman.png` | 5 | [](https://greatcharacters.miraheze.org/wiki/Superman) | Pablo Pereira | Pas trouvée | Non |
-| `wonder_woman_01.webp` | 5 | [](https://versus-compendium.fandom.com/wiki/Wonder_Woman) | Pablo Pereira | Pas trouvée | Non |
+| `superman.png` | 5 | [Superman](https://greatcharacters.miraheze.org/wiki/Superman) | Pablo Pereira | Pas trouvée | Non |
+| `wonder_woman_01.webp` | 5 | [Wonder Woman](https://versus-compendium.fandom.com/wiki/Wonder_Woman) | Pablo Pereira | Pas trouvée | Non |
 | `01Batman1966.jpg` | 6 | [Poster de la série](https://www.imdb.com/title/tt0059968/)  | Alexis Guilbault | Pas trouvée | Non |
 | `02Batman1989.webp` | 6 | [Poster du film](https://en.wikipedia.org/wiki/Batman_%281989_film%29)  | Alexis Guilbault | Pas trouvée | Non |
 | `03Batman-animated-series.webp` | 6 | [Poster de la série](https://batman.fandom.com/wiki/Batman:_The_Animated_Series)  | Alexis Guilbault | Pas trouvée | Non |
