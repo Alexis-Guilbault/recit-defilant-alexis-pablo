@@ -6,6 +6,7 @@
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
+          <h2>${chapter.titre}</h2>
           <div class="scroll-right">
           <div>
             <img src="${chapter.medias[0].src}" alt="${chapter.medias[0].alt}" />

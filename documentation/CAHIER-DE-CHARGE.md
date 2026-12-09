@@ -67,11 +67,11 @@ Avec ce modèle, on peut spécifier le type d'animation et adapter le JSON en co
 
 ## 6. La dataviz
 
-- **Chapitre** : 1
-- **La question** à laquelle le moment répond : Combien de bandes-dessinnées contiennent Batman ?
-- **Genre de données souhaitées** : Nombre de numéros de BD contenant Batman
+- **Chapitre** : 2
+- **La question** à laquelle le moment répond : Où serait situé Gotham ?
+- **Genre de données souhaitées** : Coordonnées de Gotham
 - **La forme imaginée** : Chiffre géant
-- **Ce qu'elles racontent dans le récit** : L'importance de Batman dans l'univers des bandes-dessinées.
+- **Ce qu'elles racontent dans le récit** : Positionnement géographique de Gotham
 
 ## 7. L'inventaire des médias
 
