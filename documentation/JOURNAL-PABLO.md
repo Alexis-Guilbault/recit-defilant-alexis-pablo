@@ -17,6 +17,14 @@ J'aime beaucoup le concept de parallax et le site ici le montre très bien et j'
 
 https://codepen.io/isladjan/pen/abdyPBw
 
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé : https://github.com/MrPoutineQc/warren-theriault_recit-defilant 
+- Récit testé : https://mrpoutineqc.github.io/warren-theriault_recit-defilant/
+- Mon rapport de tests croisés : https://github.com/MrPoutineQc/warren-theriault_recit-defilant/issues/3
+
+
+
 ## 5 questions à chaque bloc de cours
 
 <br>
