@@ -31,6 +31,7 @@ body {
       height: 10vw;
       background-color: #222;
       opacity: 0.5;
+      border-radius: 100%;
       &.actif {
         background-color: yellow;
         opacity: 0.75;

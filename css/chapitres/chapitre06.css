@@ -22,7 +22,6 @@
   #adaptations {
     & .scroll-right {
       gap: 50vw;
-      width: 100vw;
       & > div {
         flex-direction: column;
         width: 70vw;

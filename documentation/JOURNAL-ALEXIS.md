@@ -1,3 +1,9 @@
+# QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé : https://github.com/CherriRaspberri/recit_defilant_laliberte_sirois-tanguay
+- Récit testé : https://cherriraspberri.github.io/recit_defilant_laliberte_sirois-tanguay/
+- Mon rapport de tests croisés : https://github.com/CherriRaspberri/recit_defilant_laliberte_sirois-tanguay/issues/18
+
 # Bloc 1 : Concept
 
 https://www.sbs.com.au/theboat/ : Effets parallax (ex. images défilent plus lentement derrière le texte, effets de tweening avec parallax sur certaines animations d'images) Je garderais l'effet parallax du texte vs. les images.
