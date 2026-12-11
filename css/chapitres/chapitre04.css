@@ -82,6 +82,30 @@
     100% { opacity: 0; }
 }
 
+@media screen and (max-width: 450px) {
+    #intro-ennemis {
+        &>.villain {
+        width: 80%;
+        &>img {
+            max-width: 70%;
+            max-height: 70%;
+        }
+        &:nth-child(3)>img {
+            transform: translate(0);
+        }
+        &:nth-child(4)>img {
+            transform: translate(0);
+        }
+        &:nth-child(5)>img {
+            transform: translate(0);
+        }
+        &:nth-child(6)>img {
+            transform: translate(0);
+        }
+    }
+    }
+}
+
 @supports (animation-timeline: scroll()) {
   @media screen and (prefers-reduced-motion: no-preference) {
     #intro-ennemis {

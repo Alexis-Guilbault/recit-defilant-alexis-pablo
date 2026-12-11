@@ -14,13 +14,14 @@
     padding: 10% 5%;
   }
   & > .images {
+    width: 100vw;
     display: flex;
     align-items: flex-end;
     & > .calque-gotham {
+      height: 100vh;
       position: absolute;
       display: block;
       pointer-events: none;
-      height: 100vh;
       aspect-ratio: 16/15;
       &:nth-child(1) {
         z-index: 3;
@@ -59,7 +60,50 @@
   to { transform: translateY(70%); }
 }
 
+@media screen and (max-width: 450px) {
+  .images {
+    display: flex;
+    align-items: center;
+    & > .calque-gotham {
+      width: 100vw;
+      position: absolute;
+      display: block;
+      pointer-events: none;
+      aspect-ratio: 16/15;
+    }
+  }
+
+  @keyframes calque01 {
+    from { transform: translateY(-40%); }
+    to { transform: translateY(40%); }
+  }
+  @keyframes calque02 {
+    from { transform: translateY(-30%); }
+    to { transform: translateY(40%); }
+  }
+  @keyframes calque03 {
+    from { transform: translateY(-35%); }
+    to { transform: translateY(45%); }
+  }
+  @keyframes calque04 {
+    from { transform: translateY(-40%); }
+    to { transform: translateY(70%); }
+  }
+}
+
 @supports (animation-timeline: scroll()) {
+  .images {
+    width: 100vw;
+    display: flex;
+    align-items: flex-end;
+    & > .calque-gotham {
+      height: 100vw;
+      position: absolute;
+      display: block;
+      pointer-events: none;
+    }
+  }
+
   @media screen and (prefers-reduced-motion: no-preference) {
     .calque-gotham {
       animation-timeline: view();
