@@ -21,6 +21,7 @@
     }
 }
 
+/*animation en soit de mes classes*/
 .slide_left {
     animation-name: slide-left;
     animation-duration: 500ms;
@@ -33,6 +34,7 @@
     opacity: 1 !important;
 }
 
+/*Ma section d'animation pour faire apparraitre mes imgs une du cote droit et l'autre du cote gauche*/
 @keyframes slide-left {
     from {
         opacity: 0;

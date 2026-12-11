@@ -1,3 +1,4 @@
+/*La stucture general de mon css : commence avec ce qui englobe toute la section et on rentre dans les div ou id dans mon html grace a &*/
 #intro-batman {
   background-color: black;
   margin: 0;
