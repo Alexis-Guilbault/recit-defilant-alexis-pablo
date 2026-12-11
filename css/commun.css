@@ -17,17 +17,6 @@ body {
   flex-direction: column;
 }
 
-@media screen and (max-width: 960px) {
-  body {
-    font-family: "Jolly Lodger";
-    font-size: 3vw;
-    margin: 0;
-    overflow-x: clip;
-    display: flex;
-    flex-direction: column;
-  }
-}
-
 #navigation {
   z-index: 10;
   position: fixed;
@@ -63,5 +52,22 @@ body {
   *, *::before, *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  body {
+    font-family: "Jolly Lodger";
+    font-size: 3vw;
+    margin: 0;
+    overflow-x: clip;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  body {
+    font-size: 5vw;
   }
 }
