@@ -5,6 +5,9 @@
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
 
+  //ma section html de mon ch1 en js avec mon json
+  // mes img src se font diriger vers le json (medias , numero de l'image et src ce qui va chercher) meme chose mais pour le alt
+  //le ${chapter.texte} est juste pour chercher le text qui doit safficher de mon json
   return `
         <div class="container-ch1">
           <div class="comic-cover">
@@ -31,9 +34,11 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+  // va chercher mon text-ch1
   const texte = section.querySelector(".text-ch1");
   const images = section.querySelectorAll(".comic-mouvement img");
-
+//le trigger (texte) cest la qui va commencer
+//le += cest la la distance pour mon anim
   const tl_text = gsap.timeline({
     scrollTrigger: {
       trigger: texte,

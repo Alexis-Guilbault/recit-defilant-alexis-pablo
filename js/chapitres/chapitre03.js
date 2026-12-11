@@ -3,6 +3,7 @@
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
+// Comme le ch1 on prend les donnees du json 
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
 
@@ -51,6 +52,7 @@ const observer_left = new IntersectionObserver((entries) => {
   threshold: 1,                          // visible à 100 %
 });
 
+//fait l'anim pour les img odd 
 document.querySelectorAll("#intro-allies>div:nth-child(odd)").forEach((card) => {
   observer_left.observe(card);
 });
@@ -67,7 +69,7 @@ const observer_right = new IntersectionObserver((entries) => {
 }, {
   threshold: 1,                          // visible à 100 %
 });
-
+//fait l'anim pour les img even 
 document.querySelectorAll("#intro-allies>div:nth-child(even)").forEach((card) => {
   observer_right.observe(card);
 });
