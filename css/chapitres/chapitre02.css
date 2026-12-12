@@ -44,50 +44,87 @@
 }
 
 @keyframes calque01 {
-  from { transform: translateY(-40%); }
-  to { transform: translateY(40%); }
+  from {
+    transform: translateY(-40%);
+  }
+  to {
+    transform: translateY(40%);
+  }
 }
 @keyframes calque02 {
-  from { transform: translateY(-30%); }
-  to { transform: translateY(40%); }
+  from {
+    transform: translateY(-30%);
+  }
+  to {
+    transform: translateY(40%);
+  }
 }
 @keyframes calque03 {
-  from { transform: translateY(-45%); }
-  to { transform: translateY(50%); }
+  from {
+    transform: translateY(-45%);
+  }
+  to {
+    transform: translateY(50%);
+  }
 }
 @keyframes calque04 {
-  from { transform: translateY(-55%); }
-  to { transform: translateY(70%); }
+  from {
+    transform: translateY(-55%);
+  }
+  to {
+    transform: translateY(70%);
+  }
 }
 
 @media screen and (max-width: 450px) {
-  .images {
-    display: flex;
-    align-items: center;
-    & > .calque-gotham {
-      width: 100vw;
-      position: absolute;
-      display: block;
-      pointer-events: none;
-      aspect-ratio: 16/15;
+  #intro-gotham {
+    & > .images {
+      display: flex;
+      align-items: center;
+      & > .calque-gotham {
+        width: 100vw;
+        position: absolute;
+        display: block;
+        pointer-events: none;
+        aspect-ratio: 16/15;
+      }
+    }
+    & > .texte {
+      width: 100%;
     }
   }
 
   @keyframes calque01 {
-    from { transform: translateY(-40%); }
-    to { transform: translateY(40%); }
+    from {
+      transform: translateY(-40%);
+    }
+    to {
+      transform: translateY(40%);
+    }
   }
   @keyframes calque02 {
-    from { transform: translateY(-30%); }
-    to { transform: translateY(40%); }
+    from {
+      transform: translateY(-30%);
+    }
+    to {
+      transform: translateY(40%);
+    }
   }
   @keyframes calque03 {
-    from { transform: translateY(-35%); }
-    to { transform: translateY(45%); }
+    from {
+      transform: translateY(-35%);
+    }
+    to {
+      transform: translateY(45%);
+    }
   }
   @keyframes calque04 {
-    from { transform: translateY(-40%); }
-    to { transform: translateY(70%); }
+    from {
+      transform: translateY(-40%);
+    }
+    to {
+      transform: translateY(70%);
+    }
   }
 }
 
