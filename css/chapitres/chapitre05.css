@@ -1,3 +1,4 @@
+
 #intro-dc {
     width: 100%;
     color: white;
@@ -11,20 +12,19 @@
         background-repeat: no-repeat;
         background-position: center;
 
-        &>div.image {
+        & > div.image {
             display: flex;
             flex-direction: column;
             align-items: center;
             width: 50%;
             height: 100%;
 
-            &>div>img {
+            & > div > img {
                 max-height: 30vh;
-                
             }
         }
 
-        &>.intro-dc-text {
+        & > .intro-dc-text {
             width: 85%;
             text-align: center;
             background-color: rgba(0, 0, 0, 0.822);
@@ -37,7 +37,7 @@ span {
     color: red;
 }
 
-
+/* Animations parallaxe */
 @keyframes calque01 {
     from {
         transform: translateY(-25%);
@@ -58,7 +58,7 @@ span {
     }
 }
 
-
+/* Parallaxe desktop avec le prefers-reduced motion */
 @supports (animation-timeline: scroll()) {
     @media screen and (prefers-reduced-motion: no-preference) {
 
@@ -78,5 +78,57 @@ span {
             transform-origin: 50 50;
         }
 
+    }
+}
+
+/*  mobile */
+@media screen and (max-width: 450px) {
+    #intro-dc {
+        padding: 15vh 0;
+
+        .bg-batcave {
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+
+            & > div.image {
+                flex-direction: row;
+                justify-content: center;
+                width: 100%;
+                gap: 2%;
+
+                & > div {
+                    width: 33%;
+
+                    & > img {
+                        width: 100%;
+                        max-height: 20vh;
+                        object-fit: contain;
+                    }
+                }
+            }
+
+            & > .intro-dc-text {
+                width: 90%;
+                font-size: 5vw;
+
+                & > h2 {
+                    font-size: 8vw;
+                }
+            }
+        }
+    }
+
+    /* Ajustement du parallaxe mobile */
+    @supports (animation-timeline: view()) {
+        @media screen and (prefers-reduced-motion: no-preference) {
+            .image {
+                animation-range: entry -50% exit 250%;
+            }
+
+            .bg-batcave {
+                animation-range: entry -50% exit 250%;
+            }
+        }
     }
 }

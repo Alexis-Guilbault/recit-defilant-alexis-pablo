@@ -43,12 +43,13 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: texte,
       start: "top top",
-      end: "+=370%",
+      end: "bottom bottom",
       pin: true,
       pinSpacing: false,
       
     }
 });
+
 }
 
 
