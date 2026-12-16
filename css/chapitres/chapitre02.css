@@ -8,19 +8,19 @@
   height: 100vh;
   display: flex;
 
-  &>.texte {
+  & > .texte {
     width: 50%;
     position: absolute;
     z-index: 5;
     padding: 10% 5%;
   }
 
-  &>.images {
+  & > .images {
     width: 100vw;
     display: flex;
     align-items: flex-end;
 
-    &>.calque-gotham {
+    & > .calque-gotham {
       height: 100vh;
       position: absolute;
       display: block;
@@ -62,7 +62,7 @@
 
 @keyframes calque02 {
   from {
-    transform: translateY(-30%);
+    transform: translateY(-40%);
   }
 
   to {
@@ -94,11 +94,11 @@
   #intro-gotham {
     padding: 95% 0;
 
-    &>.images {
+    & > .images {
       display: flex;
       align-items: center;
 
-      &>.calque-gotham {
+      & > .calque-gotham {
         width: 100vw;
         position: absolute;
         display: block;
@@ -107,49 +107,78 @@
       }
     }
 
-    &>.texte {
+    & > .texte {
       width: 100%;
     }
   }
 
   @keyframes calque01 {
-    from {
-      transform: translateY(-40%);
-    }
-
-    to {
-      transform: translateY(40%);
-    }
+    from { transform: translateY(-40%); }
+    to { transform: translateY(40%); }
   }
 
   @keyframes calque02 {
-    from {
-      transform: translateY(-30%);
-    }
-
-    to {
-      transform: translateY(40%);
-    }
+    from { transform: translateY(-30%); }
+    to { transform: translateY(40%); }
   }
 
   @keyframes calque03 {
-    from {
-      transform: translateY(-35%);
-    }
-
-    to {
-      transform: translateY(45%);
-    }
+    from { transform: translateY(-35%); }
+    to { transform: translateY(45%); }
   }
 
   @keyframes calque04 {
-    from {
-      transform: translateY(-40%);
+    from { transform: translateY(-40%); }
+    to { transform: translateY(70%); }
+  }
+}
+
+@media screen and (min-width: 960px) {
+  #intro-gotham {
+    padding: 45% 0;
+
+    & > .images {
+      display: flex;
+      align-items: center;
+
+      & > .calque-gotham {
+        width: 50vw;
+        position: absolute;
+        display: block;
+        pointer-events: none;
+        aspect-ratio: 16/9;
+        &:nth-child(3) {
+          width: 100vw;
+        }
+        &:nth-child(4) {
+          margin-left: 50vw;
+        }
+      }
     }
 
-    to {
-      transform: translateY(70%);
+    & > .texte {
+      width: 50%;
     }
+  }
+
+  @keyframes calque01 {
+    from { transform: translateY(-70%); }
+    to { transform: translateY(60%); }
+  }
+
+  @keyframes calque02 {
+    from { transform: translateY(-70%); }
+    to { transform: translateY(60%); }
+  }
+
+  @keyframes calque03 {
+    from { transform: translateY(-70%); }
+    to { transform: translateY(90%); }
+  }
+
+  @keyframes calque04 {
+    from { transform: translateY(-70%); }
+    to { transform: translateY(80%); }
   }
 }
 
@@ -159,7 +188,7 @@
     display: flex;
     align-items: flex-end;
 
-    &>.calque-gotham {
+    & > .calque-gotham {
       height: 100vw;
       position: absolute;
       display: block;
@@ -173,11 +202,11 @@
       animation-range: entry -50% exit 150%;
 
       &:nth-child(1) {
-        animation-name: calque01;
+        animation-name: calque02;
       }
 
       &:nth-child(2) {
-        animation-name: calque02;
+        animation-name: calque01;
       }
 
       &:nth-child(3) {

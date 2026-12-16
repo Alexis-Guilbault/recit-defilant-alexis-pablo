@@ -71,8 +71,8 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".joker > img",
       start: "center center", // le haut de la scène touche le haut de l'écran
-      end: "+=600%", // la séquence dure 2 écrans de défilement
-      pin: true, // la scène reste en place pendant ce temps
+      end: "bottom top", // la scène reste en place pendant ce temps
+      pin: true,
       pinSpacing: false,
     },
   });
@@ -80,7 +80,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".two-face > img",
       start: "center center", // le haut de la scène touche le haut de l'écran
-      end: "+=475%", // la séquence dure 2 écrans de défilement
+      end: "bottom top", // la séquence dure 2 écrans de défilement
       pin: true, // la scène reste en place pendant ce temps
       pinSpacing: false,
     },
@@ -89,7 +89,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".penguin > img",
       start: "center center", // le haut de la scène touche le haut de l'écran
-      end: "+=360%", // la séquence dure 2 écrans de défilement
+      end: "bottom top", // la séquence dure 2 écrans de défilement
       pin: true, // la scène reste en place pendant ce temps
       pinSpacing: false,
     },
@@ -98,7 +98,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".catwoman > img",
       start: "center center", // le haut de la scène touche le haut de l'écran
-      end: "+=240%", // la séquence dure 2 écrans de défilement
+      end: "bottom top", // la séquence dure 2 écrans de défilement
       pin: true, // la scène reste en place pendant ce temps
       pinSpacing: false,
     },
@@ -107,7 +107,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".riddler > img",
       start: "center center", // le haut de la scène touche le haut de l'écran
-      end: "+=100%", // la séquence dure 2 écrans de défilement
+      end: "bottom top", // la séquence dure 2 écrans de défilement
       pin: true, // la scène reste en place pendant ce temps
       pinSpacing: false,
     },
