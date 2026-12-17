@@ -1,16 +1,13 @@
-// js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Prénom
-
-// js/chapitres/ch-05.js
+/* API : BatmanAPI */
 const COORDO_URL = "https://api.batmanapi.com/v1/locations/1";
 
+/* La fonction prend les coordonnées de Gotham City depuis l'API et la met dans les balises correspondantes. */
 async function loadCoordinates() {
   const response = await fetch(COORDO_URL);
   if (!response.ok) {
     throw new Error("Coordonnées introuvable (" + response.status + ")");
   }
   const data = await response.json();
-  console.log(data); // d'abord, regardez ce qui arrive
 
   let texte_longitude = document.querySelector("#longitude");
   let texte_latitude = document.querySelector("#latitude");
@@ -19,10 +16,8 @@ async function loadCoordinates() {
   texte_latitude.innerHTML = data.data.attributes.coordinates.latitude;
 }
 
-// Appelée par main.js pendant la construction de la section.
-// Retourne le HTML du média de ce chapitre.
+// Retourne le HTML du chapitre
 export function createMedia(chapter) {
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
         <div class="texte">
           <h2>${chapter.titre}</h2>
@@ -40,8 +35,7 @@ export function createMedia(chapter) {
         </div>`;
 }
 
-// Appelée par main.js, une fois tout le HTML dans la page.
-// section : l'élément <section> de ce chapitre.
+// Lorsqu'appelé, exécute la fonction loadCoordinates plus haut.
 export function animate(section, chapter) {
   loadCoordinates();
 }
