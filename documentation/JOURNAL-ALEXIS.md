@@ -106,22 +106,18 @@ Après l'optimisation :
 ![Poids des images](image-1.png)
 
 ## Questions du bloc final
-**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+**Mon plus grand défi dans ce projet, et comment je l'ai surmonté.**
 
-Corrections des rapports de QA, responsive (mobile et desktop), mouvement réduit et optimisation des médias.
+Mon plus gros défi a été de gérer le code des différents formats (responsive, prefers-reduced-motion, navigateurs, etc.), je l'ai surmonté en me fixant différents format et m'assurer qu'ils soient tous fonctionnels.
 
-**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+**Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.**
 
-Faire fonctionner la barre de navigation. J'ai réussi à le corriger en plaçant les fonctions pour créer les composantes Vue dans la fonction init() pour que le HTML soit chargé avant la création de la barre de navigation (qui, autrement, n'a aucun HTML pour se créer.)
+Ma plus grande fierté a été l'animation parrallaxe du chapitre 2. Je trouve que c'est une technique très simple à intégrer, mais pourtant extrêmement efficace et pertinente.
 
-**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+**Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.**
 
-Comment fonctionne les GitHub issues, et comment faire le QA avec cette technologie.
+Je trouve que notre collaboration, autant pour la communication que pour la charge de travail a été très bien fait. Ce que j'aurais fait autrement est que j'aurais fait une maquette plus claire en équipe pour assurer une compréhension claire de la progression du récit.
 
-**Quelle est ma prochaine étape concrète?**
+**Ce que j'ai appris dans ce projet et que je vais réutiliser.**
 
-Présentation du projet.
-
-**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
-
-Pas d'IA utilisé.
+Toutes les techniques de contrôle de qualité que nous avons appris, ainsi que les techniques de GitHub que nous avons vus. (GitHub Issues, gravité, commits correctifs, travail en branches)
