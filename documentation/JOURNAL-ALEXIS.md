@@ -104,3 +104,24 @@ Avant l'optimisation :
 
 Après l'optimisation :
 ![Poids des images](image-1.png)
+
+## Questions du bloc final
+**Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)**
+
+Corrections des rapports de QA, responsive (mobile et desktop), mouvement réduit et optimisation des médias.
+
+**Quelle a été ma principale difficulté et comment je l'ai surmontée?**
+
+Faire fonctionner la barre de navigation. J'ai réussi à le corriger en plaçant les fonctions pour créer les composantes Vue dans la fonction init() pour que le HTML soit chargé avant la création de la barre de navigation (qui, autrement, n'a aucun HTML pour se créer.)
+
+**Qu'est-ce que j'ai appris que je ne savais pas avant?**
+
+Comment fonctionne les GitHub issues, et comment faire le QA avec cette technologie.
+
+**Quelle est ma prochaine étape concrète?**
+
+Présentation du projet.
+
+**Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
+
+Pas d'IA utilisé.
