@@ -113,23 +113,39 @@
   }
 
   @keyframes calque01 {
-    from { transform: translateY(-40%); }
-    to { transform: translateY(40%); }
+    from {
+      transform: translateY(-40%);
+    }
+    to {
+      transform: translateY(40%);
+    }
   }
 
   @keyframes calque02 {
-    from { transform: translateY(-30%); }
-    to { transform: translateY(40%); }
+    from {
+      transform: translateY(-30%);
+    }
+    to {
+      transform: translateY(40%);
+    }
   }
 
   @keyframes calque03 {
-    from { transform: translateY(-35%); }
-    to { transform: translateY(45%); }
+    from {
+      transform: translateY(-35%);
+    }
+    to {
+      transform: translateY(45%);
+    }
   }
 
   @keyframes calque04 {
-    from { transform: translateY(-40%); }
-    to { transform: translateY(70%); }
+    from {
+      transform: translateY(-40%);
+    }
+    to {
+      transform: translateY(70%);
+    }
   }
 }
 
@@ -162,40 +178,43 @@
   }
 
   @keyframes calque01 {
-    from { transform: translateY(-70%); }
-    to { transform: translateY(60%); }
+    from {
+      transform: translateY(-70%);
+    }
+    to {
+      transform: translateY(60%);
+    }
   }
 
   @keyframes calque02 {
-    from { transform: translateY(-70%); }
-    to { transform: translateY(60%); }
+    from {
+      transform: translateY(-70%);
+    }
+    to {
+      transform: translateY(60%);
+    }
   }
 
   @keyframes calque03 {
-    from { transform: translateY(-70%); }
-    to { transform: translateY(90%); }
+    from {
+      transform: translateY(-70%);
+    }
+    to {
+      transform: translateY(90%);
+    }
   }
 
   @keyframes calque04 {
-    from { transform: translateY(-70%); }
-    to { transform: translateY(80%); }
+    from {
+      transform: translateY(-70%);
+    }
+    to {
+      transform: translateY(80%);
+    }
   }
 }
 
 @supports (animation-timeline: scroll()) {
-  .images {
-    width: 100vw;
-    display: flex;
-    align-items: flex-end;
-
-    & > .calque-gotham {
-      height: 100vw;
-      position: absolute;
-      display: block;
-      pointer-events: none;
-    }
-  }
-
   @media screen and (prefers-reduced-motion: no-preference) {
     .calque-gotham {
       animation-timeline: view();
@@ -216,6 +235,47 @@
       &:nth-child(4) {
         animation-name: calque04;
       }
+    }
+  }
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+  #intro-gotham {
+    padding: 0% 0;
+    height: 150vh;
+
+    & > .images {
+      & > .calque-gotham {
+        &:nth-child(1) {
+          transform: translateY(0%);
+        }
+
+        &:nth-child(2) {
+          transform: translateY(0%);
+        }
+
+        &:nth-child(3) {
+          transform: translateY(0%);
+        }
+
+        &:nth-child(4) {
+          transform: translateY(0%);
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width: 450px) {
+    #intro-gotham {
+      padding: 0% 0;
+      height: 100vh;
+    }
+  }
+
+  @media screen and (min-width: 960px) {
+    #intro-gotham {
+      padding: 0% 0;
+      height: 100vh;
     }
   }
 }

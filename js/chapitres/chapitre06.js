@@ -75,16 +75,20 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: ".scroll-right",
-      start: "top top", // le haut de la scène touche le haut de l'écran
-      end: "+=1500%", // la séquence dure 2 écrans de défilement
-      pin: true, // la scène reste en place pendant ce temps
-      scrub: true,
-    },
-  });
-  tl.to(".scroll-right", {
-    x: "-1500vw",
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: ".scroll-right",
+        start: "top top", // le haut de la scène touche le haut de l'écran
+        end: "+=1500%", // la séquence dure 2 écrans de défilement
+        pin: true, // la scène reste en place pendant ce temps
+        scrub: true,
+      },
+    });
+    tl.to(".scroll-right", {
+      x: "-1500vw",
+    });
   });
 }
