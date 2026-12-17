@@ -1,10 +1,5 @@
-// js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Prénom
-
-// Appelée par main.js pendant la construction de la section.
-// Retourne le HTML du média de ce chapitre.
+// Retourne le HTML du chapitre.
 export function createMedia(chapter) {
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
           <h2>${chapter.titre}</h2>
           <div class="scroll-right">
@@ -72,8 +67,7 @@ export function createMedia(chapter) {
   `;
 }
 
-// Appelée par main.js, une fois tout le HTML dans la page.
-// section : l'élément <section> de ce chapitre.
+// Lorsqu'appelé, créé le chapitre scrollable à l'horizontal.
 export function animate(section, chapter) {
   const mm = gsap.matchMedia();
 
@@ -81,9 +75,9 @@ export function animate(section, chapter) {
     const tl = gsap.timeline({
       scrollTrigger: {
         trigger: ".scroll-right",
-        start: "top top", // le haut de la scène touche le haut de l'écran
-        end: "+=1500%", // la séquence dure 2 écrans de défilement
-        pin: true, // la scène reste en place pendant ce temps
+        start: "top top",
+        end: "+=1500%",
+        pin: true,
         scrub: true,
       },
     });

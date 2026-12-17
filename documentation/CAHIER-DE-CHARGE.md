@@ -75,6 +75,7 @@ L'histoire commence avec une présentation de Batman, puis le défilement de la 
 - **Genre de données souhaitées** : Coordonnées de Gotham
 - **La forme imaginée** : Chiffre géant
 - **Ce qu'elles racontent dans le récit** : Positionnement géographique de Gotham
+- **API** : BatmanAPI
 
 ## 7. L'inventaire des médias
 

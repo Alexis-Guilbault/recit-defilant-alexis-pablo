@@ -1,3 +1,4 @@
+/* Mise en page du chapitre pour le format tablette et desktop */
 #intro-ennemis {
   box-sizing: content-box;
   color: #fff;
@@ -7,6 +8,7 @@
   flex-direction: column;
   align-items: center;
   gap: 50vh;
+  /* Mise en page des rires (écran 1 du chapitre) */
   & > .hahas {
     box-sizing: content-box;
     height: 150vh;
@@ -36,6 +38,7 @@
       }
     }
   }
+  /* Mise en page des méchants (écran 2 du chapitre) */
   & > .villain {
     box-sizing: content-box;
     width: 40%;
@@ -70,6 +73,7 @@
   }
 }
 
+/* Animation du changement de couleur de fond */
 @keyframes changement-couleur {
   0% {
     background-color: #fff;
@@ -85,6 +89,7 @@
   }
 }
 
+/* Changement de l'opacité des rires */
 @keyframes fadeinout {
   0% {
     opacity: 0;
@@ -100,6 +105,7 @@
   }
 }
 
+/* Mise en page mobile du chapitre */
 @media screen and (max-width: 450px) {
   #intro-ennemis {
     & > .villain {
@@ -124,6 +130,7 @@
   }
 }
 
+/* Assignement des animations si le navigateur supporte la propriété animation-timeline et si prefers-reduced-motion n'est pas activé. */
 @supports (animation-timeline: scroll()) {
   @media screen and (prefers-reduced-motion: no-preference) {
     #intro-ennemis {
@@ -139,6 +146,7 @@
   }
 }
 
+/* mise en page en l'absence d'animations */
 @media screen and (prefers-reduced-motion: reduce) {
   #intro-ennemis {
     background-color: #000;
