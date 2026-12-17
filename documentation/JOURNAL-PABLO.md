@@ -88,9 +88,19 @@ https://codepen.io/isladjan/pen/abdyPBw
 
 ## Bloc 5 (Final)
 
-- J'ai fais les corrections que je devais faire suite au QA. 
-- Faire en sorte que le text du chapitre 1 n'overlap pas vers les autres chapitre. 
-- J'ai appris que les animations pour mobiles sont plus difficile a visualisé donc qu'il faut beaucoup d'essaie et d'erreurs.
-- Présenter le projet final.
-- Je n'ai pas encore utilisé d'IA pour la conception des médias.
+### Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+
+- Mon plus grand défi était de m'adapter à faire du JSON et de faire la structure de mon html en JS. J'ai assister aux tutorat pour me rafraichir la mémoire dans les notions pour accomplir ses défis.
+
+### Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+
+- Ma plus grande fierté est vraiment mon chapitre 1, il est simple mais je trouve que c'est intéréssant et que c'était un bon petit défi que je me suis donné. Aussi d'avoir compris le JSON.
+
+### Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+
+- La communication était vraiment bien, je trouve que c'était l'aspect le plus fort qu'on avait dans notre équipe. Ce que je ferais autrement c'est juste possiblement d'avoir fait le storyboard plus détaillé pour qu'on ait une direction claire de ou notre projet s'alignerai.
+
+### Ce que j'ai appris dans ce projet et que je vais réutiliser.
+
+- Je trouve que travailler sur 2 branches su github était un défi mais quand on communique bien c'était très facile à travailler comme ca.
 
