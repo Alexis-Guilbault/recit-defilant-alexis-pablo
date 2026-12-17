@@ -149,7 +149,7 @@
   }
 }
 
-@media screen and (min-width: 960px) {
+@media screen and (min-width: 1024px) {
   #intro-gotham {
     padding: 45% 0;
 
@@ -272,7 +272,7 @@
     }
   }
 
-  @media screen and (min-width: 960px) {
+  @media screen and (min-width: 1024px) {
     #intro-gotham {
       padding: 0% 0;
       height: 100vh;

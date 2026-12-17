@@ -96,3 +96,11 @@ Responsive
 **Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?**
 
 Pas d'IA utilisé.
+
+# Bloc 5 : Final
+## Optimisation
+Avant l'optimisation : 
+![Poids des images](image.png)
+
+Après l'optimisation :
+![Poids des images](image-1.png)

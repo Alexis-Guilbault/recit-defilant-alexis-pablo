@@ -7,12 +7,12 @@
   "numero":1,
   "responsable":"Pablo",
   "medias": [
-    { "type": "image", "src": "assets/images/ch1/comic_cover_01.avif", "alt": "page couverture comic de batman" },
-    { "type": "image", "src": "assets/images/ch1/comic_cover_02.jpg", "alt": "page couverture comic de batman" },
+    { "type": "image", "src": "assets/images/ch1/comic_cover_01.webp", "alt": "page couverture comic de batman" },
+    { "type": "image", "src": "assets/images/ch1/comic_cover_02.webp", "alt": "page couverture comic de batman" },
     { "type": "image", "src": "assets/images/ch1/comic_cover_03.webp", "alt": "page couverture comic de batman" },
-    { "type": "image", "src": "assets/images/ch1/comic_cover_04.jpg", "alt": "page couverture comic de batman" },
-    { "type": "image", "src": "assets/images/ch1/comic_cover_05.jpg", "alt": "page couverture comic de batman" },
-    { "type": "image", "src": "assets/images/ch1/comic_cover_06.jpg", "alt": "page couverture comic de batman" }
+    { "type": "image", "src": "assets/images/ch1/comic_cover_04.webp", "alt": "page couverture comic de batman" },
+    { "type": "image", "src": "assets/images/ch1/comic_cover_05.webp", "alt": "page couverture comic de batman" },
+    { "type": "image", "src": "assets/images/ch1/comic_cover_06.webp", "alt": "page couverture comic de batman" }
   ]
 },
 {
@@ -23,10 +23,10 @@
   "numero":2,
   "responsable":"Alexis",
   "medias": [
-    { "type": "image", "src": "assets/images/ch2/calque01.png", "alt":"Île d'Arkham" },
-    { "type": "image", "src": "assets/images/ch2/calque02.png", "alt":"Asile d'Arkham" },
-    { "type": "image", "src": "assets/images/ch2/calque03.png", "alt":"Grattes-ciels" },
-    { "type": "image", "src": "assets/images/ch2/calque04.png", "alt":"Bat-Signal" }
+    { "type": "image", "src": "assets/images/ch2/calque01.webp", "alt":"Île d'Arkham" },
+    { "type": "image", "src": "assets/images/ch2/calque02.webp", "alt":"Asile d'Arkham" },
+    { "type": "image", "src": "assets/images/ch2/calque03.webp", "alt":"Grattes-ciels" },
+    { "type": "image", "src": "assets/images/ch2/calque04.webp", "alt":"Bat-Signal" }
   ]
 },
 {
@@ -38,9 +38,9 @@
   "responsable":"Pablo",
   "medias": [
     { "type": "image", "src": "assets/images/ch3/alfred_pennyworth_02.webp", "alt": "Image d'Alfred Pennyworth" },
-    { "type": "image", "src": "assets/images/ch3/dick_grayson_01.png", "alt": "Image de Robin" },
+    { "type": "image", "src": "assets/images/ch3/dick_grayson_01.webp", "alt": "Image de Robin" },
     { "type": "image", "src": "assets/images/ch3/gordon_01.webp", "alt": "Image du commissaire Gordon" },
-    { "type": "image", "src": "assets/images/ch3/batgirl_01.png", "alt": "Image de Batgirl" }
+    { "type": "image", "src": "assets/images/ch3/batgirl_01.webp", "alt": "Image de Batgirl" }
   ]
 },
 {
@@ -53,7 +53,7 @@
   "responsable":"Alexis",
   "medias": [
     { "type": "image", "src": "assets/images/ch4/01joker.webp", "alt": "Image du Joker" },
-    { "type": "image", "src": "assets/images/ch4/02two-face.png", "alt": "Image de Double Face" },
+    { "type": "image", "src": "assets/images/ch4/02two-face.webp", "alt": "Image de Double Face" },
     { "type": "image", "src": "assets/images/ch4/03penguin.webp", "alt": "Image du Pingouin" },
     { "type": "image", "src": "assets/images/ch4/04catwoman.webp", "alt": "Image de Catwoman" },
     { "type": "image", "src": "assets/images/ch4/05riddler.webp", "alt": "Image du Sphinx" }
@@ -67,11 +67,11 @@
   "numero":5,
   "responsable":"Pablo",
   "medias": [
-    { "type": "image", "src": "assets/images/ch5/batcave_01.png", "alt": "Image de la Batcave" },
+    { "type": "image", "src": "assets/images/ch5/batcave_01.webp", "alt": "Image de la Batcave" },
     { "type": "image", "src": "assets/images/ch5/flash_02.webp", "alt": "Image de Flash" },
     { "type": "image", "src": "assets/images/ch5/green_lantern.webp", "alt": "Image de Green Lantern" },
-    { "type": "image", "src": "assets/images/ch5/aquaman.png", "alt": "Image d'Aquaman" },
-    { "type": "image", "src": "assets/images/ch5/superman.png", "alt": "Image de Superman" },
+    { "type": "image", "src": "assets/images/ch5/aquaman.webp", "alt": "Image d'Aquaman" },
+    { "type": "image", "src": "assets/images/ch5/superman.webp", "alt": "Image de Superman" },
     { "type": "image", "src": "assets/images/ch5/wonder_woman_01.webp", "alt": "Image de Wonder Woman" },
     { "type": "image", "src": "assets/images/ch5/martian_manhunter.webp", "alt": "Image de Martian Manhunter"}
   ]
@@ -90,12 +90,12 @@
   "numero":6,
   "responsable":"Alexis",
   "medias": [
-    { "type": "image", "src": "assets/images/ch6/01Batman1966.jpg", "alt": "Image de la série télévisée Batman (1966)" },
+    { "type": "image", "src": "assets/images/ch6/01Batman1966.webp", "alt": "Image de la série télévisée Batman (1966)" },
     { "type": "image", "src": "assets/images/ch6/02Batman1989.webp", "alt": "Image du film Batman (1989)" },
     { "type": "image", "src": "assets/images/ch6/03batman-animated-series.webp", "alt": "Image de la série animée Batman (1992)" },
-    { "type": "image", "src": "assets/images/ch6/04dark-knight.jpg", "alt": "Image du Chevalier Noir (2008)" },
-    { "type": "image", "src": "assets/images/ch6/05arkham-asylum.jpg", "alt": "Image du jeu Arkham Asylum (2009)" },
-    { "type": "image", "src": "assets/images/ch6/06the-batman.jpg", "alt": "Image de Le Batman (2022)" }
+    { "type": "image", "src": "assets/images/ch6/04dark-knight.webp", "alt": "Image du Chevalier Noir (2008)" },
+    { "type": "image", "src": "assets/images/ch6/05arkham-asylum.webp", "alt": "Image du jeu Arkham Asylum (2009)" },
+    { "type": "image", "src": "assets/images/ch6/06the-batman.webp", "alt": "Image de Le Batman (2022)" }
   ]
 }
 ]
