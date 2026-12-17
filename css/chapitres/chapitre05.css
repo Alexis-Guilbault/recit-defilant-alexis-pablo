@@ -40,21 +40,21 @@ span {
 /* Animations parallaxe */
 @keyframes calqueHeros {
     from {
-        transform: translateY(-25%);
+        transform: translateY(-10%);
     }
 
     to {
-        transform: translateY(25%);
+        transform: translateY(7%);
     }
 }
 
 @keyframes calqueFond {
     from {
-        transform: translateY(-40%);
+        transform: translateY(-30%);
     }
 
     to {
-        transform: translateY(40%);
+        transform: translateY(30%);
     }
 }
 
