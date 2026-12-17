@@ -83,3 +83,14 @@ https://codepen.io/isladjan/pen/abdyPBw
 - J'ai compris comment bien utiliser et intégrer des données json dans mon js.
 - Paufiner la page pour la rendre plus belle et arranger les animations pour que ce soit mieux.
 - Je n'ai pas encore utilisé d'IA pour la conception des médias. 
+
+---
+
+## Bloc 5 (Final)
+
+- J'ai fais les corrections que je devais faire suite au QA. 
+- Faire en sorte que le text du chapitre 1 n'overlap pas vers les autres chapitre. 
+- J'ai appris que les animations pour mobiles sont plus difficile a visualisé donc qu'il faut beaucoup d'essaie et d'erreurs.
+- Présenter le projet final.
+- Je n'ai pas encore utilisé d'IA pour la conception des médias.
+
